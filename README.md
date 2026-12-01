@@ -15,6 +15,14 @@ Independent researcher and builder working on **formal verification (Lean 4)**, 
 
 ---
 
+## Preprints
+
+| Title | Record | Status |
+|---|---|---|
+| *Synchronizability Braess Paradox on Trees: A Computational Census up to Order 17 and Alkane Carbon Skeletons* | [doi:10.5281/zenodo.24728792](https://doi.org/10.5281/zenodo.24728792) · [code and data](https://github.com/alpalbayrak91-boop/spectral-braess-trees) | Preprint, 1 December 2026; not peer reviewed |
+
+---
+
 ## Upstream Open-Mathematics Contributions
 
 ### Google DeepMind — Formal Conjectures (Lean 4)
