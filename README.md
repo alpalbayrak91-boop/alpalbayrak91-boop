@@ -17,8 +17,20 @@ Independent researcher and builder working on **formal verification (Lean 4)**, 
 
 ## Upstream Open-Mathematics Contributions
 
-- [`google-deepmind/formal-conjectures#8289`](https://github.com/google-deepmind/formal-conjectures/pull/8289) — Formalization of **Erdős Problem #117** (abelian subgroup covers), CLA verified (`OPEN`, awaiting review)
-- [`google-deepmind/formal-conjectures#8295`](https://github.com/google-deepmind/formal-conjectures/pull/8295) — Cycle-chord bounds and exact values `f(n)` for `n <= 5` on **Erdős Problem #642**, CLA verified (`OPEN`, awaiting review)
+### Google DeepMind — Formal Conjectures (Lean 4)
+
+**6 submitted pull requests · 6 reviewer-approved · 0 merged** (verified 1 December 2026). Each received an explicit approving review from Bo Cowgill. Approval is distinct from upstream merge.
+
+| Pull request | Contribution | Review status |
+|---|---|---|
+| [#8289](https://github.com/google-deepmind/formal-conjectures/pull/8289) | Erdős Problem #117 — formalize abelian subgroup covers | Approved, open |
+| [#8295](https://github.com/google-deepmind/formal-conjectures/pull/8295) | Erdős Problem #642 — cycle-chord bounds and exact small values up to n = 5 | Approved, open |
+| [#8324](https://github.com/google-deepmind/formal-conjectures/pull/8324) | Erdős Problem #954 — strict monotonicity of Rosen's sequence and lower bound | Approved, open |
+| [#8678](https://github.com/google-deepmind/formal-conjectures/pull/8678) | Erdős Problem #173 — equilateral exception via half-open strip colouring | Approved, open |
+| [#8772](https://github.com/google-deepmind/formal-conjectures/pull/8772) | Erdős Problem #945 — equivalence of two formulations | Approved, open |
+| [#8808](https://github.com/google-deepmind/formal-conjectures/pull/8808) | Weakly first-countable topology — Arens space counterexample | Approved, open |
+
+[See current pull requests on GitHub](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop)
 
 ---
 
