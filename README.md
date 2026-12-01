@@ -19,7 +19,7 @@ Independent researcher and builder working on **formal verification (Lean 4)**, 
 
 ### Google DeepMind — Formal Conjectures (Lean 4)
 
-**6 submitted pull requests · 6 reviewer-approved · 0 merged** (verified 1 December 2026). Each received an explicit approving review from Bo Cowgill. Approval is distinct from upstream merge.
+**8 submitted pull requests · 6 reviewer-approved · 2 under review · 0 merged** (verified 1 December 2026). Each received an explicit approving review from Bo Cowgill. Approval is distinct from upstream merge.
 
 | Pull request | Contribution | Review status |
 |---|---|---|
@@ -29,8 +29,21 @@ Independent researcher and builder working on **formal verification (Lean 4)**, 
 | [#8678](https://github.com/google-deepmind/formal-conjectures/pull/8678) | Erdős Problem #173 — equilateral exception via half-open strip colouring | Approved, open |
 | [#8772](https://github.com/google-deepmind/formal-conjectures/pull/8772) | Erdős Problem #945 — equivalence of two formulations | Approved, open |
 | [#8808](https://github.com/google-deepmind/formal-conjectures/pull/8808) | Weakly first-countable topology — Arens space counterexample | Approved, open |
+| [#8916](https://github.com/google-deepmind/formal-conjectures/pull/8916) | Erdős Problem #64 — extremal context for f(k) and a four-vertex lemma | Under review (revision submitted) |
+| [#8917](https://github.com/google-deepmind/formal-conjectures/pull/8917) | Erdős Problem #272 — general bounds and exact small values | Under review (revision submitted) |
 
 [See current pull requests on GitHub](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop)
+
+### Erdős Problems community database (Terence Tao's `teorth/erdosproblems`)
+
+**1 merged pull request · 1 open pull request · 2 open issues with computed sequence values** (verified 1 December 2026).
+
+| Item | Contribution | Status |
+|---|---|---|
+| [PR #560](https://github.com/teorth/erdosproblems/pull/560) | OEIS links for Problems #643 (t = 2) and #1146 | Merged 29 November 2026 |
+| [PR #629](https://github.com/teorth/erdosproblems/pull/629) | Link Problem #600 to OEIS A400028 | Open |
+| [Issue #563](https://github.com/teorth/erdosproblems/issues/563) | Problem #585 — small values a(1..14) of the extremal function | Open |
+| [Issue #630](https://github.com/teorth/erdosproblems/issues/630) | Problem #643 (t = 3) — small values g_3(n) for n ≤ 10 | Open |
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
