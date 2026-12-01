@@ -19,7 +19,7 @@ Independent researcher and builder working on **formal verification (Lean 4)**, 
 
 ### Google DeepMind — Formal Conjectures (Lean 4)
 
-**8 submitted pull requests · 6 reviewer-approved · 2 under review · 0 merged** (verified 1 December 2026). Each received an explicit approving review from Bo Cowgill. Approval is distinct from upstream merge.
+**8 submitted pull requests · 6 reviewer-approved · 2 under review · 0 merged** (verified 1 December 2026). Six received an explicit approving review from Bo Cowgill; two are under review after a requested revision. Approval is distinct from upstream merge.
 
 | Pull request | Contribution | Review status |
 |---|---|---|
