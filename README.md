@@ -20,6 +20,7 @@ Independent researcher and builder working on **formal verification (Lean 4)**, 
 | Title | Record | Status |
 |---|---|---|
 | *Synchronizability Braess Paradox on Trees: A Computational Census up to Order 17 and Alkane Carbon Skeletons* | [doi:10.5281/zenodo.24728792](https://doi.org/10.5281/zenodo.24728792) · [code and data](https://github.com/alpalbayrak91-boop/spectral-braess-trees) | Preprint, 1 December 2026; not peer reviewed |
+| *Small values and explicit constructions for Erdős Problem #585: graphs without two edge-disjoint cycles on the same vertex set* | [doi:10.5281/zenodo.24729898](https://doi.org/10.5281/zenodo.24729898) · [code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/papers/e585) | Preprint, 1 December 2026; not peer reviewed |
 
 ---
 
