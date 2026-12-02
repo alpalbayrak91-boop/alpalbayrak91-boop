@@ -6,22 +6,22 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 ## Research preprints
 
-Five preprints with public Zenodo records and accompanying computational materials. **These are preprints, not peer-reviewed journal publications.**
+Six preprints with public Zenodo records and accompanying computational materials. **These are preprints, not peer-reviewed journal publications.**
 
 | Preprint | Contribution | Paper · Code and data |
 |---|---|---|
-| **Graphs without cycles of length divisible by four are far from cubic** | A connected subcubic graph with no cycle of length divisible by four satisfies `7e ≤ 10n − 7` (tight, extremal graphs determined), with a degree-deviation bound for general graphs. | [v1.0, 2 Dec 2026](https://doi.org/10.5281/zenodo.24741651) |
+| **Graphs without cycles of length divisible by four are far from cubic** | A connected subcubic graph with no cycle of length divisible by four satisfies `7e ≤ 10n − 7` (sharp, with extremal graphs characterized), with a degree-deviation bound for general graphs. Version 1.1 gives the equality characterization for the degree-deviation bound and improves bounds involving degree-two vertices. | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24748198) · [All versions](https://doi.org/10.5281/zenodo.24741650) |
 | **Vertex-replacement constructions avoiding power-of-two cycles** | An explicit cubic graph establishes the upper bound `f(6) ≤ 8,514` in the Erdős–Gyárfás setting, with gadget and obstruction results. This is a finite upper-bound construction, not a resolution of the full conjecture. | [v1.2, 2 Dec 2026](https://doi.org/10.5281/zenodo.24735880) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/adaylar/s5_erdos_gyarfas_f6_8538) |
-| **Small values and explicit constructions for Erdős Problem #585** | Exact values for orders 11–14, bounds for order 15, and explicit constructions for graphs without two edge-disjoint cycles on the same vertex set. | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24736092) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/papers/e585) |
+| **Small values and explicit constructions for Erdős Problem #585** | Exact values for orders 11–14, bounds for order 15, and explicit constructions for graphs without two edge-disjoint cycles on the same vertex set. Version 1.1 reports an infinite-family construction and a linear lower bound. | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24736092) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/papers/e585) |
 | **Average-mixing Braess chords in trees** | A complete census up to order 15 and a twin-arm theorem for average transfer in continuous-time quantum walks. | [v1.0, 2 Dec 2026](https://doi.org/10.5281/zenodo.24736200) · [Repository](https://github.com/alpalbayrak91-boop/spectral-braess-trees/tree/main/amb_chords) |
 | **Synchronizability Braess Paradox on Trees** | A computational census up to order 17, including alkane carbon skeletons, with code, data and algebraic certificates. Version 1.1 proves the asymptotic amplification ratio for forked spiders (Theorem 4.3, computer-assisted constants). | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24741215) · [Repository](https://github.com/alpalbayrak91-boop/spectral-braess-trees) |
 | **An independent exclusion of weight 234 on 23 × 24** | An independent computational upper bound `z(23,24;3,3) ≤ 233`. A stronger bound appeared shortly beforehand; no priority or record claim is made. | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24734930) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/adaylar/s6_zarankiewicz_23x24_233) |
 
 All Zenodo records in one place: [Zenodo community page](https://zenodo.org/communities/alp-albayrak) · [search by ORCID](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0008-9737-4477%22&sort=newest) · [ORCID 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477).
 
-Version histories: [Erdős–Gyárfás](https://doi.org/10.5281/zenodo.24734250) · [Erdős #585](https://doi.org/10.5281/zenodo.24729897) · [Braess on trees](https://doi.org/10.5281/zenodo.24728791) · [Zarankiewicz](https://doi.org/10.5281/zenodo.24734360).
+Version histories: [Mod-4 cycle-free graphs](https://doi.org/10.5281/zenodo.24741650) · [Erdős–Gyárfás](https://doi.org/10.5281/zenodo.24734250) · [Erdős #585](https://doi.org/10.5281/zenodo.24729897) · [Braess on trees](https://doi.org/10.5281/zenodo.24728791) · [Zarankiewicz](https://doi.org/10.5281/zenodo.24734360).
 
-For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pillon) and 8,644 (de Vallibus); references and scope are given in the first preprint. For Zarankiewicz, see [J. Davies's result](https://github.com/jasondavies/zarankiewicz-numbers/commit/021ba59ef03eeaecfe8d1bc338ae0bdbd7e594d6), which gives `z(23,24;3,3) ≤ 232` and `z(24,24;3,3) = 240`.
+For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pillon) and 8,644 (de Vallibus); references and scope are given in the corresponding preprint. For Zarankiewicz, see [J. Davies's result](https://github.com/jasondavies/zarankiewicz-numbers/commit/021ba59ef03eeaecfe8d1bc338ae0bdbd7e594d6), which gives `z(23,24;3,3) ≤ 232` and `z(24,24;3,3) = 240`.
 
 **Research data:** [Erdős small-value data, solvers and Lean proofs, v1.1.0](https://doi.org/10.5281/zenodo.24729216) · [All versions](https://doi.org/10.5281/zenodo.24457109) · [Original v1.0.0](https://doi.org/10.5281/zenodo.24457110).
 
@@ -29,7 +29,7 @@ For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pil
 
 ### Google DeepMind — Formal Conjectures
 
-As of **2 December 2026:** 10 submitted pull requests, of which 6 have an explicit approving review, 2 have received change requests and 2 have not yet received a formal review. All 10 remain open; **none has merged**. Reviewer approval is not upstream acceptance or peer review.
+As of **2 December 2026:** 10 submitted pull requests, all 10 with an explicit approving review from Bo Cowgill (`bocowgill`). Two were approved after revisions. All 10 remain open; **none has merged**. Reviewer approval is not upstream acceptance or academic peer review. Contributions include machine-checked proofs of known results, new reusable Lean lemmas, and formal statements of conjectures; they do not represent ten newly solved open research problems.
 
 | Pull request | Contribution | Status |
 |---|---|---|
@@ -39,12 +39,12 @@ As of **2 December 2026:** 10 submitted pull requests, of which 6 have an explic
 | [#8678](https://github.com/google-deepmind/formal-conjectures/pull/8678) | Erdős #173 — equilateral exception via half-open strip colouring | Reviewer-approved |
 | [#8772](https://github.com/google-deepmind/formal-conjectures/pull/8772) | Erdős #945 — equivalence of two formulations | Reviewer-approved |
 | [#8808](https://github.com/google-deepmind/formal-conjectures/pull/8808) | Weakly first-countable topology — Arens space counterexample | Reviewer-approved |
-| [#8916](https://github.com/google-deepmind/formal-conjectures/pull/8916) | Erdős #64 — extremal context and four-vertex lemma | Changes requested |
-| [#8917](https://github.com/google-deepmind/formal-conjectures/pull/8917) | Erdős #272 — general bounds and exact small values through N = 3 | Changes requested |
-| [#8953](https://github.com/google-deepmind/formal-conjectures/pull/8953) | Group theory — 8-torsion involutions and 2-primary torsion | Awaiting review |
-| [#8956](https://github.com/google-deepmind/formal-conjectures/pull/8956) | Erdős #709 — formal proof of an upper bound by straddle peeling | Awaiting review |
+| [#8916](https://github.com/google-deepmind/formal-conjectures/pull/8916) | Erdős #64 — extremal context and four-vertex lemma (revised citations and scope) | Reviewer-approved after revision |
+| [#8917](https://github.com/google-deepmind/formal-conjectures/pull/8917) | Erdős #272 — general bounds and exact small values through N = 3 (revised attribution and scope) | Reviewer-approved after revision |
+| [#8953](https://github.com/google-deepmind/formal-conjectures/pull/8953) | Group theory — two reusable modules on 8-torsion involutions and 2-primary torsion | Reviewer-approved |
+| [#8956](https://github.com/google-deepmind/formal-conjectures/pull/8956) | Erdős #709 — formal proof of Erdős–Surányi's square-root upper bound by straddle peeling | Reviewer-approved |
 
-[Live list of submissions](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop). The six approving reviews were submitted by Bo Cowgill.
+[Live list of submissions](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop). The reviews include mathematical checks against cited sources and proof arguments. The Lean code and review histories are available in the individual pull requests.
 
 ### Erdős Problems community database
 
