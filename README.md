@@ -6,7 +6,7 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 ## Research preprints
 
-Six preprints with public Zenodo records and accompanying computational materials. **These are preprints, not peer-reviewed journal publications.**
+Seven distinct DOI-backed research outputs are listed on this profile: six preprints and one research data/code archive (see below). **The six papers are preprints, not peer-reviewed journal publications.**
 
 | Preprint | Contribution | Paper · Code and data |
 |---|---|---|
