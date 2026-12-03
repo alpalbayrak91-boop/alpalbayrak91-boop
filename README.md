@@ -6,10 +6,11 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 ## Research preprints
 
-Seven distinct DOI-backed research outputs are listed on this profile: six preprints and one research data/code archive (see below). **The six papers are preprints, not peer-reviewed journal publications.**
+Eight distinct DOI-backed research outputs are listed on this profile: seven preprints and one research data/code archive (see below). **The seven papers are preprints, not peer-reviewed journal publications.**
 
 | Preprint | Contribution | Paper · Code and data |
 |---|---|---|
+| **The value t(13) = 82 in Erdős Problem #272 and families with no common element** | Exhaustive search with two separately written programs gives `t(13) = 82`, and the maximum size of a family with no common element is `C(N,2) + 1` for `3 ≤ N ≤ 13`. For every `N`, each element of such a family lies in at most `C(N,2)` members (proved in the note, using two lemmas of Z. Yang). The search produces no proof certificate; the problem remains open for `14 ≤ N < 19227`. | [v1.0, 3 Dec 2026](https://doi.org/10.5281/zenodo.24780738) · code and logs in the record |
 | **Graphs without cycles of length divisible by four are far from cubic** | A connected subcubic graph with no cycle of length divisible by four satisfies `7e ≤ 10n − 7` (sharp, with extremal graphs characterized), with a degree-deviation bound for general graphs. Version 1.1 gives the equality characterization for the degree-deviation bound and improves bounds involving degree-two vertices. | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24748198) · [All versions](https://doi.org/10.5281/zenodo.24741650) |
 | **Vertex-replacement constructions avoiding power-of-two cycles** | An explicit cubic graph establishes the upper bound `f(6) ≤ 8,514` in the Erdős–Gyárfás setting, with gadget and obstruction results. This is a finite upper-bound construction, not a resolution of the full conjecture. | [v1.2, 2 Dec 2026](https://doi.org/10.5281/zenodo.24735880) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/adaylar/s5_erdos_gyarfas_f6_8538) |
 | **Small values and explicit constructions for Erdős Problem #585** | Exact values for orders 11–14, bounds for order 15, and explicit constructions for graphs without two edge-disjoint cycles on the same vertex set. Version 1.1 reports an infinite-family construction and a linear lower bound. | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24736092) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/papers/e585) |
@@ -19,7 +20,7 @@ Seven distinct DOI-backed research outputs are listed on this profile: six prepr
 
 All Zenodo records in one place: [Zenodo community page](https://zenodo.org/communities/alp-albayrak) · [search by ORCID](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0008-9737-4477%22&sort=newest) · [ORCID 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477).
 
-Version histories: [Mod-4 cycle-free graphs](https://doi.org/10.5281/zenodo.24741650) · [Erdős–Gyárfás](https://doi.org/10.5281/zenodo.24734250) · [Erdős #585](https://doi.org/10.5281/zenodo.24729897) · [Braess on trees](https://doi.org/10.5281/zenodo.24728791) · [Zarankiewicz](https://doi.org/10.5281/zenodo.24734360).
+Version histories: [Erdős #272](https://doi.org/10.5281/zenodo.24780737) · [Mod-4 cycle-free graphs](https://doi.org/10.5281/zenodo.24741650) · [Erdős–Gyárfás](https://doi.org/10.5281/zenodo.24734250) · [Erdős #585](https://doi.org/10.5281/zenodo.24729897) · [Braess on trees](https://doi.org/10.5281/zenodo.24728791) · [Zarankiewicz](https://doi.org/10.5281/zenodo.24734360).
 
 For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pillon) and 8,644 (de Vallibus); references and scope are given in the corresponding preprint. For Zarankiewicz, see [J. Davies's result](https://github.com/jasondavies/zarankiewicz-numbers/commit/021ba59ef03eeaecfe8d1bc338ae0bdbd7e594d6), which gives `z(23,24;3,3) ≤ 232` and `z(24,24;3,3) = 240`.
 
