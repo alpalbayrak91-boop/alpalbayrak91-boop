@@ -59,7 +59,9 @@ As of **2 December 2026:** 10 submitted pull requests, all 10 with an explicit a
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
 - **[A400028](https://oeis.org/A400028)** — published sequence associated with Erdős #600 (r = 2), 30 November 2026.
-- [A400041](https://oeis.org/draft/A400041), [A400042](https://oeis.org/draft/A400042), [A402994](https://oeis.org/draft/A402994) — submitted sequences associated with Erdős #642, #983 and #585 respectively; last recorded draft status on 1 December 2026. Drafts are not published entries.
+- **[A400041](https://oeis.org/A400041)** — published sequence associated with Erdős #642, 4 December 2026.
+- [A400042](https://oeis.org/draft/A400042), [A402994](https://oeis.org/draft/A402994) — submitted sequences associated with Erdős #983 and #585 respectively; last recorded draft status on 4 December 2026.
+- [A401861](https://oeis.org/A401861) (Erdős #272) — proposed extension a(13) = 82, under editorial review since 4 December 2026. Drafts are not published entries.
 - [OEIS contributor page](https://oeis.org/wiki/User:Alp_Albayrak).
 
 ## Selected open-source projects
