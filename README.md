@@ -14,7 +14,7 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 - **Erdős #272, starred families:** a [computer-free proof of Yang's staircase inequality](https://doi.org/10.5281/zenodo.24899950), including equality cases and a sharp degree bound. This does not resolve the unrestricted problem for all N.
 - **Erdős #600:** [exact value `e(19,10) = 129`](https://doi.org/10.5281/zenodo.24753308), using an explicit lower-bound witness and a checked SAT/DRAT upper-bound certificate.
 - **Open mathematics:** 17 reviewer-approved submissions to Formal Conjectures (all still open), two merged Erdős Problems database PRs, and published OEIS contributions.
-- **Computational neuroscience:** [four public preprint manuscripts and reproducibility code](https://github.com/alpalbayrak91-boop/alplab-connectome-laws), separately from the Zenodo record count.
+- **Computational neuroscience:** ongoing research in connectomics, cortical dynamics and cross-species neurophysiology; manuscripts are in preparation and have not been published.
 
 ### Publications and research archives
 
@@ -87,18 +87,11 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 - **[A401861](https://oeis.org/A401861)** (Erdős #272) — extension `a(13) = 82` approved and published on **4 December 2026**, credited to Alp Albayrak. The lower bound follows from Szabó’s construction; the upper bound is obtained by exhaustive search with two separately written programs. [Research preprint](https://doi.org/10.5281/zenodo.24780738). The published OEIS entry still ends at `n = 13` as of 7 December 2026; the separate [6 December preprint](https://doi.org/10.5281/zenodo.24894954) reports the values at `n = 14, 15`.
 - [OEIS contributor page](https://oeis.org/wiki/User:Alp_Albayrak).
 
-## Computational neuroscience
+## Computational neuroscience — ongoing research
 
-[**AlpLab Connectome Laws**](https://github.com/alpalbayrak91-boop/alplab-connectome-laws) (v1.2.0) brings together four preprint manuscripts, open-data C++/Python pipelines, falsification tests and 21 Lean 4 formal theorems reported in the repository. The formal theorems concern mathematical properties of the models; they do not establish the biological hypotheses independently. The analyses use public connectomic, electrophysiological and transcriptomic datasets.
+Current research explores neuromodulatory gating, cortical conduction and measurement, cross-species ion-channel scaling, and sensorimotor connectome organization. The work uses public connectomics, electrophysiology and transcriptomics datasets, with reproducible computational pipelines, falsification tests and formal mathematical checks.
 
-| Manuscript | Research focus |
-|---|---|
-| [1 · Neuromodulatory shunting and sleep](https://github.com/alpalbayrak91-boop/alplab-connectome-laws/blob/main/papers/paper1_bilinear_gpcr_sleep_write_protection.pdf) | Compartment-specific neuromodulation and sleep-related memory protection across C. elegans, Drosophila connectomes and mammalian cortex. |
-| [2 · Cortical timing and measurement](https://github.com/alpalbayrak91-boop/alplab-connectome-laws/blob/main/papers/paper2_cortical_conduction_delay_and_calcium_blindness.pdf) | MICrONS 3D geometry, Neuropixels electrophysiology, conduction-delay models, and limitations of calcium imaging and spike sorting. |
-| [3 · Ion-channel scaling and resonance](https://github.com/alpalbayrak91-boop/alplab-connectome-laws/blob/main/papers/paper3_allometric_inductive_resonance_patchseq.pdf) | Cross-species Patch-seq comparisons, layer-5 subtype stratification, and donor-clustered resonance analyses. |
-| [4 · Sensorimotor bottlenecks](https://github.com/alpalbayrak91-boop/alplab-connectome-laws/blob/main/papers/paper4_neck_bottleneck_corollary_gate.pdf) | Effective-rank asymmetries and candidate GABAergic gating pathways in whole-CNS Drosophila datasets. |
-
-**Status:** GitHub-hosted preprints, not external journal publications; biological findings require independent evaluation. The repository reports both positive and falsified hypotheses. These four manuscripts are not included in the 13 Zenodo records above.
+**Status:** Research and manuscript preparation in progress. The neuroscience manuscripts have not yet been published and are not counted among the 13 Zenodo records above.
 
 ## Selected open-source projects
 
