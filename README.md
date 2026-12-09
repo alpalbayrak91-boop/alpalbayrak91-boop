@@ -4,22 +4,27 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
 
-## Research outputs — 13 Zenodo records
+## Research outputs — 16 Zenodo records
 
-**13 DOI-backed records: 12 preprints + 1 research data/code archive.** These are distinct records (some are follow-up papers), not counts of independent discoveries or versions. **The papers are preprints, not peer-reviewed journal publications.** The record list and latest versions were checked against Zenodo on 7 December 2026. The significance column describes the scope of the reported contributions, not independently assessed research impact.
+**16 DOI-backed records: 15 preprints + 1 research data/code archive.** These are distinct records (some are follow-up papers), not counts of independent discoveries or versions. **The papers are preprints, not peer-reviewed journal publications.** The record list and latest versions were checked against Zenodo on 9 December 2026. The significance column describes the scope of the reported contributions, not independently assessed research impact.
 
 ### Recent highlights
+
+- **Erdős #272, non-starred families:** a [new structural preprint](https://doi.org/10.5281/zenodo.24945214) proves a rank bound for families whose pairwise intersections have size at most five, and gives partial branch reductions. The unrestricted conjecture remains open.
 
 - **Erdős #272:** reported exact values `t(13) = 82`, `t(14) = 95`, `t(15) = 109` in the [unconditional v3 preprint](https://doi.org/10.5281/zenodo.24894954), with computer-assisted verification and a public archive. The preprint credits J. Bie's earlier independent result for `t(14)`.
 - **Erdős #272, starred families:** a [computer-free proof of Yang's staircase inequality](https://doi.org/10.5281/zenodo.24899950), including equality cases and a sharp degree bound. This does not resolve the unrestricted problem for all N.
 - **Erdős #600:** [exact value `e(19,10) = 129`](https://doi.org/10.5281/zenodo.24753308), using an explicit lower-bound witness and a checked SAT/DRAT upper-bound certificate.
-- **Open mathematics:** 17 reviewer-approved submissions to Formal Conjectures (all still open), two merged Erdős Problems database PRs, and published OEIS contributions.
-- **Computational neuroscience:** ongoing research in connectomics, cortical dynamics and cross-species neurophysiology; manuscripts are in preparation and have not been published.
+- **Open mathematics:** 17 reviewer-approved submissions to Formal Conjectures (all still open), including six with two additional approving reviewers; two merged Erdős Problems database PRs; three published OEIS sequences and an approved extension to an existing sequence.
+- **Computational neuroscience:** two public preprints on [Drosophila descending pathways](https://doi.org/10.5281/zenodo.24954412) and [cross-species layer-5 input resistance](https://doi.org/10.5281/zenodo.24984722); additional research is ongoing.
 
 ### Publications and research archives
 
 | Research output | Reported contribution | Scientific significance | Latest Zenodo version · Code and data |
 |---|---|---|---|
+| **Subclass composition and within-subclass differences in layer-5 input resistance across human, macaque and mouse cortex** | Reanalysis of public Patch-seq data (241 human, 80 macaque and 35 mouse neurons) distinguishes subclass composition from within-subclass differences. Adjustment for subclass attenuates the human–macaque coefficient; the within-IT donor-level difference is reported as 39.9 MΩ (95% donor-bootstrap interval 3.3–72.7 MΩ). | **Exploratory comparative neurophysiology.** Cohort-dependent estimates, not a universal species law; the ET contrast is imprecise. | [v1.0, 8 Dec 2026](https://doi.org/10.5281/zenodo.24984722) · reproducibility archive in record |
+| **Descending cholinergic pathways reach ascending neurons through disproportionately GABAergic interneurons** | Controlled two-connectome analysis reports a residual 6–8 percentage-point excess of GABAergic relay input specific to descending pathways onto ascending neurons after target-baseline adjustment. Most of the original contrast reflects target composition. | **Connectome-based evidence, not direct functional proof of gating.** Robust in male data; weaker in female data and not significant at the stricter threshold of 10. Version 2 supersedes the broader v1 interpretation. | [v2, 8 Dec 2026](https://doi.org/10.5281/zenodo.24954412) · code and outputs in record |
+| **An endpoint dichotomy for Erdős Problem #272 and a rank bound for non-starred families with short intersections** | Reports a four-branch reduction and proves that a non-starred family with all pairwise intersections of size at most five has size at most `C(N,2)+1`. Branch 2 is not fully proved. | **Partial structural progress.** Forces long intersections in non-starred families of size B(N); does not settle the unrestricted conjecture. | [7 Dec 2026](https://doi.org/10.5281/zenodo.24945214) · exhaustive-check scripts in record |
 | **The values t(13)=82, t(14)=95 and t(15)=109 in Erdős Problem #272** | Reports `t(N) = C(N,2) + floor((N−1)/4) + 1` for `N = 13, 14, 15`. Version 3 is unconditional: a colouring certificate bounds starred families, and a signed-incidence quadratic form reduces the nonstarred cases to finite searches. Source, logs, checksums and replay scripts are public; see Section 5 for the precise rerun scope. J. Bie obtained `t(14)=95` independently one day earlier ([Bie's preprint](https://doi.org/10.5281/zenodo.24877040)). | **Exact finite cases.** Extends the reported exact range through N = 15; the unrestricted conjecture is not settled by this paper. | [v3, 6 Dec 2026](https://doi.org/10.5281/zenodo.24894954) · [v1](https://doi.org/10.5281/zenodo.24892841) · [reproducibility archive](https://zenodo.org/records/24894954) |
 | **A computer-free proof of the staircase defect-one inequality in Erdős Problem #272** | Gives an analytic proof of Yang's inequality `D(S) − P(S) ≤ 1`, with equality exactly for the full square staircase families of sizes 2, 4 and 6. Also derives structural restrictions for extremal starred families and a sharp degree bound for points outside the common intersection, including the one-unit improvement when the complementary set is absent. | **Structural and proof simplification.** Removes the computational step from Yang's starred-family proof, not a proof of the unrestricted conjecture. | [v3, 6 Dec 2026](https://doi.org/10.5281/zenodo.24899950) · code and checks in record |
 | **Boolean intervals in the Bruhat order of S_n for n ≤ 8** | Enumerates Boolean intervals by dimension for `n ≤ 8` (29,757,420 total at n = 8), reports maximum dimensions matching Klein's bound in this range and counts non-Boolean intervals with the same rank sizes. Multiple programs cross-check the census. | **Finite enumerative combinatorics.** Supplies reproducible tables and sharp examples in the stated range, not an extension of Klein's general upper bound. | [v1, 6 Dec 2026](https://doi.org/10.5281/zenodo.24899231) · code and data in record |
@@ -44,7 +49,7 @@ For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pil
 
 ### Google DeepMind — Formal Conjectures
 
-As of **7 December 2026:** 17 submitted pull requests, each with an explicit approving GitHub review from Bo Cowgill (`bocowgill`), including four approved after requested revisions. All 17 remain open; **none has merged**. Reviewer approval is not upstream acceptance or academic peer review. Contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they do not represent 17 newly solved open research problems.
+As of **9 December 2026:** 17 submitted pull requests, each with an explicit approving GitHub review from Bo Cowgill (`bocowgill`), including four approved after requested revisions. All 17 remain open; **none has merged**. Six of these (#9284, #9290, #9308, #9309, #9310, #9331) also received approving reviews from `mo271` and `Paul-Lez`. Reviewer approval is not upstream acceptance or academic peer review. Contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they do not represent 17 newly solved open research problems.
 
 | Pull request | Contribution | Status |
 |---|---|---|
@@ -78,20 +83,22 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 | [PR #629](https://github.com/teorth/erdosproblems/pull/629) — link #600 to OEIS A400028 | **Merged, 5 Dec 2026** |
 | [Issue #563](https://github.com/teorth/erdosproblems/issues/563) — computed small values for #585 | Open |
 | [Issue #630](https://github.com/teorth/erdosproblems/issues/630) — computed small values for #643 (t = 3) | Open |
+| [PR #727](https://github.com/teorth/erdosproblems/pull/727) — links #585 to OEIS A402994, credits my computations in #563, and independently checks n = 4–8 | Open; submitted by `Deldor14`, not by me |
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
 - **[A400028](https://oeis.org/A400028)** — published sequence associated with Erdős #600 (r = 2), 30 November 2026.
 - **[A400041](https://oeis.org/A400041)** — published sequence associated with Erdős #642, 4 December 2026.
-- [A400042](https://oeis.org/draft/A400042), [A402994](https://oeis.org/draft/A402994) — submitted sequences associated with Erdős #983 and #585 respectively; public pages still show allocated IDs rather than published sequences as of 7 December 2026.
-- **[A401861](https://oeis.org/A401861)** (Erdős #272) — extension `a(13) = 82` approved and published on **4 December 2026**, credited to Alp Albayrak. The lower bound follows from Szabó’s construction; the upper bound is obtained by exhaustive search with two separately written programs. [Research preprint](https://doi.org/10.5281/zenodo.24780738). The published OEIS entry still ends at `n = 13` as of 7 December 2026; the separate [6 December preprint](https://doi.org/10.5281/zenodo.24894954) reports the values at `n = 14, 15`.
+- **[A402994](https://oeis.org/A402994)** — published 7 December 2026 (editor Sean A. Irvine); maximum number of edges in an n-vertex graph without two edge-disjoint cycles on the same vertex set (Erdős #585), with values through n = 14. See [preprint](https://doi.org/10.5281/zenodo.24736092), [issue #563](https://github.com/teorth/erdosproblems/issues/563), and [third-party PR #727](https://github.com/teorth/erdosproblems/pull/727).
+- [A400042](https://oeis.org/draft/A400042) — submitted sequence associated with Erdős #983; publication not confirmed.
+- **[A401861](https://oeis.org/A401861)** (Erdős #272) — extension `a(13) = 82` approved and published on **4 December 2026**, credited to Alp Albayrak. The lower bound follows from Szabó’s construction; the upper bound is obtained by exhaustive search with two separately written programs. [Research preprint](https://doi.org/10.5281/zenodo.24780738). A subsequent extension through `n = 15` was submitted on 6 December; editorial publication of that extension has not been confirmed. The separate [6 December preprint](https://doi.org/10.5281/zenodo.24894954) reports the values at `n = 14, 15`.
 - [OEIS contributor page](https://oeis.org/wiki/User:Alp_Albayrak).
 
-## Computational neuroscience — ongoing research
+## Computational neuroscience — preprints and ongoing research
 
 Current research explores neuromodulatory gating, cortical conduction and measurement, cross-species ion-channel scaling, and sensorimotor connectome organization. The work uses public connectomics, electrophysiology and transcriptomics datasets, with reproducible computational pipelines, falsification tests and formal mathematical checks.
 
-**Status:** Research and manuscript preparation in progress. The neuroscience manuscripts have not yet been published and are not counted among the 13 Zenodo records above.
+**Status:** Two neuroscience preprints are publicly available on Zenodo and included in the 16-record inventory above. The Drosophila paper is listed at its revised second version; the layer-5 Patch-seq analysis is exploratory. Neither has undergone external human peer review. Additional manuscripts remain in preparation.
 
 ## Selected open-source projects
 
