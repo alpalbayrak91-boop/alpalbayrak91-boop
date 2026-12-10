@@ -8,16 +8,6 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 **18 DOI-backed records: 17 preprints + 1 research data/code archive.** These are distinct records (some are follow-up papers), not counts of independent discoveries or versions. **The papers are preprints, not peer-reviewed journal publications.** The record list and latest versions were checked against Zenodo on 10 December 2026. The significance column describes the scope of the reported contributions, not independently assessed research impact.
 
-### Recent highlights
-
-- **Erdős #272, non-starred families:** a [new structural preprint](https://doi.org/10.5281/zenodo.24945214) proves a rank bound for families whose pairwise intersections have size at most five, and gives partial branch reductions. The unrestricted conjecture remains open.
-
-- **Erdős #272:** reported exact values `t(13) = 82`, `t(14) = 95`, `t(15) = 109` in the [unconditional v3 preprint](https://doi.org/10.5281/zenodo.24894954), with computer-assisted verification and a public archive. The preprint credits J. Bie's earlier independent result for `t(14)`.
-- **Erdős #272, starred families:** a [computer-free proof of Yang's staircase inequality](https://doi.org/10.5281/zenodo.24899950), including equality cases and a sharp degree bound. This does not resolve the unrestricted problem for all N.
-- **Erdős #600:** [exact value `e(19,10) = 129`](https://doi.org/10.5281/zenodo.24753308), using an explicit lower-bound witness and a checked SAT/DRAT upper-bound certificate.
-- **Open mathematics:** 17 reviewer-approved submissions to Formal Conjectures (all still open), including six with two additional approving reviewers; two merged Erdős Problems database PRs; three published OEIS sequences and an approved extension to an existing sequence.
-- **Computational neuroscience:** four public preprints: [Drosophila descending pathways](https://doi.org/10.5281/zenodo.24954412), [cross-species layer-5 input resistance](https://doi.org/10.5281/zenodo.24984722), [ER5→EL ring-neuron wiring across four fly connectomes](https://doi.org/10.5281/zenodo.25047107) and [axonal path-length dispersion of cortical interneurons in MICrONS](https://doi.org/10.5281/zenodo.25047234). The last one reports a negative result: no evidence for class-specific delay equalization.
-
 ### Publications and research archives
 
 | Research output | Reported contribution | Scientific significance | Latest Zenodo version · Code and data |
