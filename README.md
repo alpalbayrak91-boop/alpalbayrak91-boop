@@ -75,7 +75,7 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 | [PR #629](https://github.com/teorth/erdosproblems/pull/629) — link #600 to OEIS A400028 | **Merged, 5 Dec 2026** |
 | [Issue #563](https://github.com/teorth/erdosproblems/issues/563) — computed small values for #585 | Open |
 | [Issue #630](https://github.com/teorth/erdosproblems/issues/630) — computed small values for #643 (t = 3) | Open |
-| [PR #727](https://github.com/teorth/erdosproblems/pull/727) — links #585 to OEIS A402994, credits my computations in #563, and independently checks n = 4–8 | Open; submitted by `Deldor14`, not by me |
+| [PR #727](https://github.com/teorth/erdosproblems/pull/727) — links #585 to OEIS A402994, credits my computations in #563, and independently checks n = 4–8 | Merged 9 December 2026; submitted by `Deldor14`, not by me. [A402994 is linked on the problem page](https://www.erdosproblems.com/585). |
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
