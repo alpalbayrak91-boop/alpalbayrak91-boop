@@ -41,6 +41,10 @@ For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pil
 
 ## Contributions to open mathematics
 
+### Open Math OS — approved research team
+
+My research team **AlpLab Formal Math** was approved on the Open Math OS platform. This is approval of our participating team, not employment or membership in the platform's core staff, and does not imply an award or endorsement of our research results.
+
 ### Google DeepMind — Formal Conjectures
 
 As of **11 December 2026:** 17 submitted pull requests, each with an explicit approving GitHub review from Bo Cowgill (`bocowgill`), including four approved after requested revisions. **Six were merged on 9 December 2026; 11 remain open with approving reviews.** The six merged PRs (#9284, #9290, #9308, #9309, #9310, #9331) also received approving reviews from `mo271` and `Paul-Lez`. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. Contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they do not represent 17 newly solved open research problems.
