@@ -4,9 +4,11 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
 
+**Research snapshot (11 December 2026):** 18 Zenodo records (17 preprints and one research software/data archive); 17 pull requests to Google DeepMind Formal Conjectures (6 merged, 11 open, all with approving reviews); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
+
 ## Research outputs — 18 Zenodo records
 
-**18 DOI-backed records: 17 preprints + 1 research data/code archive.** These are distinct records (some are follow-up papers), not counts of independent discoveries or versions. **The papers are preprints, not peer-reviewed journal publications.** The record list and latest versions were checked against Zenodo on 10 December 2026. The significance column describes the scope of the reported contributions, not independently assessed research impact.
+**18 DOI-backed records: 17 preprints + 1 research data/code archive.** These are distinct records (some are follow-up papers), not counts of independent discoveries or versions. **The papers are preprints, not peer-reviewed journal publications.** The record list and latest versions were checked against the Zenodo API on 11 December 2026. The significance column describes the scope of the reported contributions, not independently assessed research impact.
 
 ### Publications and research archives
 
@@ -41,7 +43,7 @@ For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pil
 
 ### Google DeepMind — Formal Conjectures
 
-As of **9 December 2026:** 17 submitted pull requests, each with an explicit approving GitHub review from Bo Cowgill (`bocowgill`), including four approved after requested revisions. All 17 remain open; **none has merged**. Six of these (#9284, #9290, #9308, #9309, #9310, #9331) also received approving reviews from `mo271` and `Paul-Lez`. Reviewer approval is not upstream acceptance or academic peer review. Contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they do not represent 17 newly solved open research problems.
+As of **11 December 2026:** 17 submitted pull requests, each with an explicit approving GitHub review from Bo Cowgill (`bocowgill`), including four approved after requested revisions. **Six were merged on 9 December 2026; 11 remain open with approving reviews.** The six merged PRs (#9284, #9290, #9308, #9309, #9310, #9331) also received approving reviews from `mo271` and `Paul-Lez`. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. Contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they do not represent 17 newly solved open research problems.
 
 | Pull request | Contribution | Status |
 |---|---|---|
@@ -55,17 +57,17 @@ As of **9 December 2026:** 17 submitted pull requests, each with an explicit app
 | [#8917](https://github.com/google-deepmind/formal-conjectures/pull/8917) | Erdős #272 — general bounds and exact small values through N = 3 (revised attribution and scope) | Reviewer-approved after revision |
 | [#8953](https://github.com/google-deepmind/formal-conjectures/pull/8953) | Group theory — two reusable modules on 8-torsion involutions and 2-primary torsion | Reviewer-approved |
 | [#8956](https://github.com/google-deepmind/formal-conjectures/pull/8956) | Erdős #709 — formal proof of Erdős–Surányi's square-root upper bound by straddle peeling | Reviewer-approved |
-| [#9284](https://github.com/google-deepmind/formal-conjectures/pull/9284) | Erdős #210 — Palomar proof link for `f(7) = 3` | Reviewer-approved after revision |
-| [#9290](https://github.com/google-deepmind/formal-conjectures/pull/9290) | Erdős #395 — Palomar proof link for sharpness | Reviewer-approved after revision |
-| [#9308](https://github.com/google-deepmind/formal-conjectures/pull/9308) | Erdős #395 — Palomar proof link for the radius-one variant | Reviewer-approved |
-| [#9309](https://github.com/google-deepmind/formal-conjectures/pull/9309) | Erdős #210 — Palomar links for three declarations, including the Kelly–Moser lower bound | Reviewer-approved |
-| [#9310](https://github.com/google-deepmind/formal-conjectures/pull/9310) | Manickam–Miklós–Singhi conjecture — Palomar link for the known quadratic-range theorem | Reviewer-approved |
-| [#9331](https://github.com/google-deepmind/formal-conjectures/pull/9331) | Erdős #482 — Palomar proof link for Stoll's explicit construction | Reviewer-approved |
+| [#9284](https://github.com/google-deepmind/formal-conjectures/pull/9284) | Erdős #210 — Palomar proof link for `f(7) = 3` | **Merged, 9 Dec 2026** |
+| [#9290](https://github.com/google-deepmind/formal-conjectures/pull/9290) | Erdős #395 — Palomar proof link for sharpness | **Merged, 9 Dec 2026** |
+| [#9308](https://github.com/google-deepmind/formal-conjectures/pull/9308) | Erdős #395 — Palomar proof link for the radius-one variant | **Merged, 9 Dec 2026** |
+| [#9309](https://github.com/google-deepmind/formal-conjectures/pull/9309) | Erdős #210 — Palomar links for three declarations, including the Kelly–Moser lower bound | **Merged, 9 Dec 2026** |
+| [#9310](https://github.com/google-deepmind/formal-conjectures/pull/9310) | Manickam–Miklós–Singhi conjecture — Palomar link for the known quadratic-range theorem | **Merged, 9 Dec 2026** |
+| [#9331](https://github.com/google-deepmind/formal-conjectures/pull/9331) | Erdős #482 — Palomar proof link for Stoll's explicit construction | **Merged, 9 Dec 2026** |
 | [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) | Erdős #138 — documentation correction to Berlekamp's van der Waerden bound | Reviewer-approved |
 
 [Live list of submissions](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop). The reviews include mathematical checks against cited sources and proof arguments. The Lean code and review histories are available in the individual pull requests. For the Palomar-linked contributions, the full proofs are in separate repositories, and the upstream declarations retain their existing `by sorry` stubs with links to the registered proofs.
 
-Selected external proof repositories: [Erdős #210](https://github.com/alpalbayrak91-boop/erdos210-palomar) · [Erdős #395](https://github.com/alpalbayrak91-boop/erdos395-palomar) · [MMS quadratic range](https://github.com/alpalbayrak91-boop/mms-quadratic-palomar) · [Erdős #482](https://github.com/alpalbayrak91-boop/erdos482-stoll-palomar) · [OEIS formalizations](https://github.com/alpalbayrak91-boop/fc-oeis-palomar). Repository proofs and registry checks are distinct from upstream merges.
+Selected external proof repositories: [Erdős #210](https://github.com/alpalbayrak91-boop/erdos210-palomar) · [Erdős #395](https://github.com/alpalbayrak91-boop/erdos395-palomar) · [MMS quadratic range](https://github.com/alpalbayrak91-boop/mms-quadratic-palomar) · [Erdős #482](https://github.com/alpalbayrak91-boop/erdos482-stoll-palomar) · [OEIS formalizations](https://github.com/alpalbayrak91-boop/fc-oeis-palomar). Repository proofs and registry checks are distinct from upstream merges; the six merged PRs register links to proofs rather than replacing the upstream `sorry` stubs.
 
 ### Erdős Problems community database
 
@@ -79,6 +81,8 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
+The statuses below reflect the last recorded editorial confirmations; a fresh OEIS check on 11 December was blocked, so unconfirmed submissions are not counted as published.
+
 - **[A400028](https://oeis.org/A400028)** — published sequence associated with Erdős #600 (r = 2), 30 November 2026.
 - **[A400041](https://oeis.org/A400041)** — published sequence associated with Erdős #642, 4 December 2026.
 - **[A402994](https://oeis.org/A402994)** — published 7 December 2026 (editor Sean A. Irvine); maximum number of edges in an n-vertex graph without two edge-disjoint cycles on the same vertex set (Erdős #585), with values through n = 14. See [preprint](https://doi.org/10.5281/zenodo.24736092), [issue #563](https://github.com/teorth/erdosproblems/issues/563), and [third-party PR #727](https://github.com/teorth/erdosproblems/pull/727).
@@ -90,7 +94,7 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 
 Current research explores neuromodulatory gating, cortical conduction and measurement, cross-species ion-channel scaling, and sensorimotor connectome organization. The work uses public connectomics, electrophysiology and transcriptomics datasets, with reproducible computational pipelines, falsification tests and formal mathematical checks.
 
-**Status:** Four neuroscience preprints are publicly available on Zenodo and included in the 18-record inventory above. The descending-pathway paper is listed at its revised second version; the layer-5 Patch-seq analysis is exploratory; the ER5 paper quantifies a qualitative observation of Hulse et al. (2021); the MICrONS paper is a controlled negative result. Neither has undergone external human peer review. Additional manuscripts remain in preparation.
+**Status:** Four neuroscience preprints are publicly available on Zenodo and included in the 18-record inventory above. The descending-pathway paper is listed at its revised second version; the layer-5 Patch-seq analysis is exploratory; the ER5 paper quantifies a qualitative observation of Hulse et al. (2021); the MICrONS paper is a controlled negative result. The four preprints have not undergone external human peer review. Additional manuscripts remain in preparation. The public [connectomics research repository](https://github.com/alpalbayrak91-boop/alplab-connectome-laws) contains analysis pipelines, earlier manuscript versions and supporting Lean algebraic lemmas; for the current empirical claims and limitations, refer to the latest Zenodo versions listed above. Formal algebraic checks do not verify empirical biological conclusions.
 
 ## Selected open-source projects
 
