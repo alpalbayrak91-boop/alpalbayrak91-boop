@@ -43,7 +43,7 @@ For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pil
 
 ### Open Math OS — approved research team
 
-My research team **AlpLab Formal Math** was approved on the Open Math OS platform. This is approval of our participating team, not employment or membership in the platform's core staff, and does not imply an award or endorsement of our research results.
+My research team **AlpLab Formal Math** was approved on the Open Math OS platform. The platform provides approved teams with sponsored access to open-model inference and scientific computing. Our recorded team allowance is up to **USD 500 per week (approximately USD 2,000 per four weeks)** in API usage value, subject to platform quotas and availability. This is in-kind research support, not a cash grant or a guaranteed monthly payment. This is approval of our participating team, not employment or membership in the platform's core staff, and does not imply an award or endorsement of our research results.
 
 ### Google DeepMind — Formal Conjectures
 
