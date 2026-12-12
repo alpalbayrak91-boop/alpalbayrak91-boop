@@ -1,5 +1,7 @@
 # Alp Albayrak — AlpLab Research
 
+<img align="right" src="assets/profile/portrait.webp" width="155" alt="Alp Albayrak" />
+
 I am 18, based in Istanbul, and I run a one-person research lab. AI systems propose proofs and write search programs; I choose the problems and decide what is released; and nothing counts until something other than its author has checked it. Mostly extremal combinatorics and Lean 4, some computational neuroscience on public data, and the tools I needed along the way.
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
@@ -188,3 +190,14 @@ The repositories document their verification procedures. Their builds and regist
 ## ProofGate independent rerun — 12 December 2026
 
 A fresh shallow clone of public commit [`2d19ef7`](https://github.com/alpalbayrak91-boop/proofgate/commit/2d19ef79e3a9d3850d783e3e88e5add6cdd54bf3) was tested on the research VM (Python 3.11.2, pytest 7.2.1). The repository self-test reported 10/10 integration steps (63.28 ms, exit 0). Four selected test modules (`test_trajectory_difc_gate.py`, `test_ast_gate_v20_hardening.py`, `test_spec_diff_reward_hack_v3_hardened_gate.py`, `test_agent_eval_v3_hardened_gate.py`) reported 44 passed in 4.70 seconds (exit 0). This was a separate rerun of repository-authored tests, not an independent security evaluation, a full test-suite run, or external human peer review. No general security guarantee follows.
+
+
+<details>
+<summary>Personal photos</summary>
+
+<p>
+  <img src="assets/profile/casual-01.webp" width="165" alt="Alp Albayrak, casual portrait" />
+  <img src="assets/profile/casual-02.webp" width="165" alt="Alp Albayrak, casual photo" />
+</p>
+
+</details>
