@@ -149,6 +149,9 @@ The following projects address complementary aspects of reproducibility and AI-a
 | **[DriftWatch](https://github.com/alpalbayrak91-boop/drift-watch)** | Monitors policy, quota and API-contract changes. | [Release](https://github.com/alpalbayrak91-boop/drift-watch/releases/latest) |
 | **[MolAudit-CI](https://github.com/alpalbayrak91-boop/molaudit-ci)** | Scientific benchmark audits for chemical split leakage, candidate-ranking bias, protein–ligand pose geometry, free-energy checks and grouped metric variance. | [Method reports](https://github.com/alpalbayrak91-boop/molaudit-ci#reproducible-method-reports) |
 | **[Vendi AST Synth](https://github.com/alpalbayrak91-boop/alplab-vendi-ast-synth)** | Experimental work on AST synthesis, equality saturation and diversity-aware selection, including Lean companion proofs. | [Release](https://github.com/alpalbayrak91-boop/alplab-vendi-ast-synth/releases/latest) |
+| **[VAIEG Merkle Guard](https://github.com/alpalbayrak91-boop/vaieg-merkle-guard)** | WebCrypto SHA-256 Merkle tree over SBOM, model and tool domains and an Ed25519 edge guard, with Lean 4 proofs. | [Repository](https://github.com/alpalbayrak91-boop/vaieg-merkle-guard) |
+| **[Open-weight Canary Gate](https://github.com/alpalbayrak91-boop/openweight-canary-gate)** | Canary evaluation, tool-schema checks and architecture-aware VRAM/KV-cache planning for open-weight LLMs. | [Repository](https://github.com/alpalbayrak91-boop/openweight-canary-gate) |
+| **[Wonderkid Forge](https://github.com/alpalbayrak91-boop/wonderkid-forge)** | Open-source repository discovery across GitHub, Hugging Face and Show HN, with a semantic router and licence ledger. | [Repository](https://github.com/alpalbayrak91-boop/wonderkid-forge) |
 
 These are research and engineering tools, not guarantees of security. A passing benchmark or a machine-checked lemma establishes only what its test or formal statement covers.
 
@@ -183,6 +186,8 @@ These are formalizations of known results; repository-level proof claims and reg
 | [Erdős #21 and #573](https://github.com/alpalbayrak91-boop/erdos21-573-palomar) | Erdős–Lovász lower bound and the upper-bound half of the Erdős–Simonovits extremal result. |
 | [Voronovskaja–Bernstein](https://github.com/alpalbayrak91-boop/voronovskaja-bernstein-palomar) | Classical Voronovskaja theorem for Bernstein operators (alpha = 1). |
 | [Green #22](https://github.com/alpalbayrak91-boop/green22-lower-nine-palomar) | Known lower-nine variant. |
+| [Erdős #210, f(7) = 3](https://github.com/alpalbayrak91-boop/erdos210-seven-palomar) | Standalone Lean 4 proof of `erdos_210.variants.seven`; linked upstream in Formal Conjectures. |
+| [Erdős #395, sharpness](https://github.com/alpalbayrak91-boop/erdos395-sharp-palomar) | Lean 4 proof that the 1/n bound is sharp (`erdos_395.variants.sharp`); linked upstream in Formal Conjectures. |
 
 The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 12 December GitHub PR status check confirmed six merged and eleven open Formal Conjectures PRs, and two merged Erdős Problems database PRs. Direct OEIS page access was unsuccessful, but a subsequent JSON API check from the research VM confirmed public records for A400028, A400041, A400042, A402994 and A401861; A401861 still ends at n = 13.
 
