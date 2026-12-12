@@ -41,7 +41,7 @@ The repositories describe their build and verification procedures. Formalizing k
 
 **Upstream contributions:** six merged Formal Conjectures PRs ([#9284](https://github.com/google-deepmind/formal-conjectures/pull/9284), [#9290](https://github.com/google-deepmind/formal-conjectures/pull/9290), [#9308](https://github.com/google-deepmind/formal-conjectures/pull/9308), [#9309](https://github.com/google-deepmind/formal-conjectures/pull/9309), [#9310](https://github.com/google-deepmind/formal-conjectures/pull/9310), [#9331](https://github.com/google-deepmind/formal-conjectures/pull/9331)) register external Palomar proof links rather than replace upstream proof stubs. Eleven additional PRs remain open.
 
-**Open mathematics databases:** two merged contributions to [Erdős Problems](https://github.com/teorth/erdosproblems) and recorded editorial contributions to OEIS, including [A400028](https://oeis.org/A400028), [A400041](https://oeis.org/A400041), [A402994](https://oeis.org/A402994) and the extension of [A401861](https://oeis.org/A401861). [Detailed statuses](RESEARCH.md#on-line-encyclopedia-of-integer-sequences-oeis); fresh OEIS access was unsuccessful on 12 December.
+**Open mathematics databases:** two merged contributions to [Erdős Problems](https://github.com/teorth/erdosproblems) and recorded editorial contributions to OEIS, including [A400028](https://oeis.org/A400028), [A400041](https://oeis.org/A400041), [A402994](https://oeis.org/A402994) and the extension of [A401861](https://oeis.org/A401861). [A400042](https://oeis.org/A400042) also returned a public record. All five records were checked via the OEIS JSON API on 12 December; A401861 still ends at n = 13. [Detailed statuses](RESEARCH.md#on-line-encyclopedia-of-integer-sequences-oeis).
 
 ## Computational neuroscience
 
@@ -60,7 +60,7 @@ These tools support research workflows; they are not security guarantees or inde
 
 | Project | Research focus |
 |---|---|
-| [ProofGate](https://github.com/alpalbayrak91-boop/proofgate) | Experimental specification, proof and agent-trajectory auditing. |
+| [ProofGate](https://github.com/alpalbayrak91-boop/proofgate) | Experimental specification, proof and agent-trajectory auditing. [Scoped clean-clone rerun: 44 tests passed; 10/10 self-test steps](RESEARCH.md#proofgate-independent-rerun--12-december-2026). |
 | [Temporal GABA Memory](https://github.com/alpalbayrak91-boop/temporal-gaba-memory) | Temporal memory and retrieval for long-horizon agents. |
 | [LeakSpec](https://github.com/alpalbayrak91-boop/leakspec-cli) | Lookahead and data leakage checks. |
 | [WheelCap](https://github.com/alpalbayrak91-boop/wheelcap) · [DriftWatch](https://github.com/alpalbayrak91-boop/drift-watch) | Package capability audits and API/policy drift monitoring. |
