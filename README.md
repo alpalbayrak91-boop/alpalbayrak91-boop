@@ -1,8 +1,25 @@
 # Alp Albayrak — AlpLab Research
 
-Independent researcher and open-source developer based in Istanbul, Türkiye. My work focuses on **computational combinatorics**, **formal verification in Lean 4**, **computational neuroscience**, and **reproducible scientific and AI-assisted research tools**.
+I am 18, based in Istanbul, and I run a one-person research lab. AI systems propose proofs and write search programs; I choose the problems and decide what is released; and nothing counts until something other than its author has checked it. Mostly extremal combinatorics and Lean 4, some computational neuroscience on public data, and the tools I needed along the way.
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
+
+**Checked by someone else**
+
+- OEIS: A400028, A400041, A402994, and a(13) = 82 in A401861 (Erdős Problem 272).
+- Google DeepMind Formal Conjectures: 6 merged pull requests linking machine-checked Lean proofs, 11 more open with approving reviews.
+- Erdős Problems database: 2 merged contributions; two of my sequences were linked there by another contributor.
+- Open Math OS: approved research team.
+
+**Three things to look at first**
+
+- *Graphs without cycles of length divisible by four are far from cubic.* A connected graph of maximum degree 3 with no such cycle satisfies 7e ≤ 10n − 7, and the bound is sharp. [Preprint](https://doi.org/10.5281/zenodo.24806973)
+- *Erdős Problem 272.* [t(13) = 82](https://doi.org/10.5281/zenodo.24780738), then [t(14) = 95 and t(15) = 109](https://doi.org/10.5281/zenodo.24894954) (t(14) was found a day earlier, independently, by J. Bie), and a [computer-free proof](https://doi.org/10.5281/zenodo.24899950) of the one computer-assisted step in Yang's theorem on starred families.
+- [erdos-kucuk-degerler](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler): exact small values for Erdős problems, with solvers, witnesses and Lean proofs.
+
+**Working on now:** the mod 4 conjecture for graphs of any degree; the upper bound in Problem 272 for families with no common element; certificates that let anyone replay an exhaustive search.
+
+**Fine print:** the papers are preprints, not peer reviewed. The Lean repositories formalize known theorems unless they say otherwise. The tools are young. AI systems did much of the proving, coding and drafting, and the readers before publication were AI systems too. If you find an error, open an issue and it will be credited.
 
 **Research snapshot (12 December 2026):** 18 Zenodo records (17 preprints and one research software/data archive); 17 pull requests to Google DeepMind Formal Conjectures (6 merged, 11 open; PR status rechecked 12 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
 
