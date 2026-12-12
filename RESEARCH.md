@@ -151,3 +151,8 @@ These are formalizations of known results; repository-level proof claims and reg
 | [Green #22](https://github.com/alpalbayrak91-boop/green22-lower-nine-palomar) | Known lower-nine variant. |
 
 The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 12 December GitHub PR status check confirmed six merged and eleven open Formal Conjectures PRs, and two merged Erdős Problems database PRs. Fresh OEIS page access was unsuccessful; prior editorial statuses above are retained.
+
+
+## ProofGate independent rerun — 12 December 2026
+
+A fresh shallow clone of public commit [`2d19ef7`](https://github.com/alpalbayrak91-boop/proofgate/commit/2d19ef79e3a9d3850d783e3e88e5add6cdd54bf3) was tested on the research VM (Python 3.11.2, pytest 7.2.1). The repository self-test reported 10/10 integration steps (63.28 ms, exit 0). Four selected test modules (`test_trajectory_difc_gate.py`, `test_ast_gate_v20_hardening.py`, `test_spec_diff_reward_hack_v3_hardened_gate.py`, `test_agent_eval_v3_hardened_gate.py`) reported 44 passed in 4.70 seconds (exit 0). This was a separate rerun of repository-authored tests, not an independent security evaluation, a full test-suite run, or external human peer review. No general security guarantee follows.
