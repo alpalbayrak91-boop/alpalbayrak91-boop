@@ -85,13 +85,13 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
-The statuses below reflect the last recorded editorial confirmations; a fresh OEIS check on 11 December was blocked, so unconfirmed submissions are not counted as published.
+The public OEIS JSON search API was successfully rechecked on 12 December 2026 from the research VM after direct page access failed. All five sequence IDs below returned public records; A401861 currently ends at a(13) = 82.
 
 - **[A400028](https://oeis.org/A400028)** — published sequence associated with Erdős #600 (r = 2), 30 November 2026.
 - **[A400041](https://oeis.org/A400041)** — published sequence associated with Erdős #642, 4 December 2026.
 - **[A402994](https://oeis.org/A402994)** — published 7 December 2026 (editor Sean A. Irvine); maximum number of edges in an n-vertex graph without two edge-disjoint cycles on the same vertex set (Erdős #585), with values through n = 14. See [preprint](https://doi.org/10.5281/zenodo.24736092), [issue #563](https://github.com/teorth/erdosproblems/issues/563), and [third-party PR #727](https://github.com/teorth/erdosproblems/pull/727).
-- [A400042](https://oeis.org/draft/A400042) — submitted sequence associated with Erdős #983; publication not confirmed.
-- **[A401861](https://oeis.org/A401861)** (Erdős #272) — extension `a(13) = 82` approved and published on **4 December 2026**, credited to Alp Albayrak. The lower bound follows from Szabó’s construction; the upper bound is obtained by exhaustive search with two separately written programs. [Research preprint](https://doi.org/10.5281/zenodo.24780738). A subsequent extension through `n = 15` was submitted on 6 December; editorial publication of that extension has not been confirmed. The separate [6 December preprint](https://doi.org/10.5281/zenodo.24894954) reports the values at `n = 14, 15`.
+- **[A400042](https://oeis.org/A400042)** — public sequence record associated with Erdős #983, confirmed accessible through the OEIS JSON search API on 12 December 2026. Exact editorial publication date and contributor attribution were not independently checked.
+- **[A401861](https://oeis.org/A401861)** (Erdős #272) — extension `a(13) = 82` approved and published on **4 December 2026**, credited to Alp Albayrak. The lower bound follows from Szabó’s construction; the upper bound is obtained by exhaustive search with two separately written programs. [Research preprint](https://doi.org/10.5281/zenodo.24780738). A subsequent extension through `n = 15` was submitted on 6 December; the public OEIS JSON record on 12 December still ends at n = 13, so the extension is not counted as published. The separate [6 December preprint](https://doi.org/10.5281/zenodo.24894954) reports the values at `n = 14, 15`.
 - [OEIS contributor page](https://oeis.org/wiki/User:Alp_Albayrak).
 
 ## Computational neuroscience — preprints and ongoing research
@@ -150,7 +150,7 @@ These are formalizations of known results; repository-level proof claims and reg
 | [Voronovskaja–Bernstein](https://github.com/alpalbayrak91-boop/voronovskaja-bernstein-palomar) | Classical Voronovskaja theorem for Bernstein operators (alpha = 1). |
 | [Green #22](https://github.com/alpalbayrak91-boop/green22-lower-nine-palomar) | Known lower-nine variant. |
 
-The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 12 December GitHub PR status check confirmed six merged and eleven open Formal Conjectures PRs, and two merged Erdős Problems database PRs. Fresh OEIS page access was unsuccessful; prior editorial statuses above are retained.
+The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 12 December GitHub PR status check confirmed six merged and eleven open Formal Conjectures PRs, and two merged Erdős Problems database PRs. Direct OEIS page access was unsuccessful, but a subsequent JSON API check from the research VM confirmed public records for A400028, A400041, A400042, A402994 and A401861; A401861 still ends at n = 13.
 
 
 ## ProofGate independent rerun — 12 December 2026
