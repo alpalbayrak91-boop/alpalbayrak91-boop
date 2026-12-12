@@ -64,6 +64,13 @@ Earlier version histories: [Erdős #272 (t(13) note)](https://doi.org/10.5281/ze
 
 For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pillon) and 8,644 (de Vallibus); references and scope are given in the corresponding preprint. For Zarankiewicz, see [J. Davies's result](https://github.com/jasondavies/zarankiewicz-numbers/commit/021ba59ef03eeaecfe8d1bc338ae0bdbd7e594d6), which gives `z(23,24;3,3) ≤ 232` and `z(24,24;3,3) = 240`.
 
+## Research Support & Acknowledgments
+
+I am grateful to the **Open Math OS team and the SAIR Foundation** for providing access to AI-assisted mathematical research tools and computational resources through the approved AlpLab Formal Math team. This is in-kind research support, not an endorsement of research results.
+
+AlpLab welcomes support for independent, open and reproducible research. Financial and in-kind contributions will be transparently acknowledged in relevant publications, subject to the applicable funding terms. Research conclusions remain independent of supporters.
+
+
 ## Contributions to open mathematics
 
 ### Open Math OS — approved research team
