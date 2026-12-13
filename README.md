@@ -6,6 +6,14 @@ I am 18, based in Istanbul, and I run a one-person research lab. AI systems prop
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
 
+**A Note for Readers and Reviewers**
+
+Given the interdisciplinary nature of my research, readers who are unfamiliar with particular areas are encouraged to consult a domain expert or use an advanced AI research agent (such as Claude's Opus or Fable, Gemini's Carbon or Neon, or ChatGPT's Astra) to independently analyze, evaluate, and verify my work.
+
+As many of my publications are recent, they may not yet be fully indexed by search engines, academic databases, or AI retrieval systems. Simply sharing my GitHub profile with an AI agent may therefore result in an incomplete or superficial assessment. For a comprehensive evaluation, I recommend providing the original papers, full-text PDFs, source code, computational evidence, and formal proofs directly to the agent or expert.
+
+Independent verification, scientific criticism, reproducibility checks, and attempts to identify errors are actively encouraged and welcomed.
+
 **Contact:** [alpalbayrak91@gmail.com](mailto:alpalbayrak91@gmail.com)
 
 **Checked by someone else**
