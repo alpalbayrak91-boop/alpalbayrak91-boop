@@ -6,6 +6,8 @@ I am 18, based in Istanbul, and I run a one-person research lab. AI systems prop
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
 
+**Contact:** [alpalbayrak91@gmail.com](mailto:alpalbayrak91@gmail.com)
+
 **Checked by someone else**
 
 - OEIS: A400028, A400041, A402994, and a(13) = 82 in A401861 (Erdős Problem 272).
