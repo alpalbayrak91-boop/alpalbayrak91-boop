@@ -4,7 +4,7 @@
 
 I am 18, based in Istanbul, and I run a one-person research lab. AI systems propose proofs and write search programs; I choose the problems and decide what is released; and nothing counts until something other than its author has checked it. Mostly extremal combinatorics and Lean 4, some computational neuroscience on public data, and the tools I needed along the way.
 
-[ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
+[ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate) · [Kaggle](https://www.kaggle.com/alpalbayrak)
 
 **A Note for Readers and Reviewers**
 
