@@ -19,7 +19,7 @@ Independent verification, scientific criticism, reproducibility checks, and atte
 **Checked by someone else**
 
 - OEIS: A400028, A400041, A402994, and a(13) = 82 in A401861 (Erdős Problem 272).
-- Google DeepMind Formal Conjectures: 6 merged pull requests linking machine-checked Lean proofs, 11 more open with approving reviews.
+- Google DeepMind Formal Conjectures: 8 merged pull requests (7 Lean proof links and 1 documentation correction), with 11 more open.
 - Erdős Problems database: 2 merged contributions; two of my sequences were linked there by another contributor.
 - Open Math OS: approved research team.
 
@@ -33,7 +33,7 @@ Independent verification, scientific criticism, reproducibility checks, and atte
 
 **Fine print:** the papers are preprints, not peer reviewed. The Lean repositories formalize known theorems unless they say otherwise. The tools are young. AI systems did much of the proving, coding and drafting, and the readers before publication were AI systems too. If you find an error, open an issue and it will be credited.
 
-**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 17 pull requests to Google DeepMind Formal Conjectures (6 merged, 11 open; PR status rechecked 12 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
+**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 19 pull requests to Google DeepMind Formal Conjectures (8 merged, 11 open; PR status rechecked 14 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
 
 ## Selected new formal mathematics
 
@@ -94,7 +94,7 @@ My research team **AlpLab Formal Math** was approved on the Open Math OS platfor
 
 ### Google DeepMind — Formal Conjectures
 
-As of **11 December 2026:** 17 submitted pull requests, each with an explicit approving GitHub review from Bo Cowgill (`bocowgill`), including four approved after requested revisions. **Six were merged on 9 December 2026; 11 remain open with approving reviews.** The six merged PRs (#9284, #9290, #9308, #9309, #9310, #9331) also received approving reviews from `mo271` and `Paul-Lez`. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. Contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they do not represent 17 newly solved open research problems.
+As of **14 December 2026:** 19 submitted pull requests, **8 merged and 11 open**. Six proof-link PRs merged on 9 December; on 13 December, [#10288](https://github.com/google-deepmind/formal-conjectures/pull/10288) linked a Palomar proof for the Erdős #573 C₄/C₅ variant and [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) corrected a documentation bound. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. These contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they are not counts of newly solved open research problems.
 
 | Pull request | Contribution | Status |
 |---|---|---|
@@ -114,11 +114,13 @@ As of **11 December 2026:** 17 submitted pull requests, each with an explicit ap
 | [#9309](https://github.com/google-deepmind/formal-conjectures/pull/9309) | Erdős #210 — Palomar links for three declarations, including the Kelly–Moser lower bound | **Merged, 9 Dec 2026** |
 | [#9310](https://github.com/google-deepmind/formal-conjectures/pull/9310) | Manickam–Miklós–Singhi conjecture — Palomar link for the known quadratic-range theorem | **Merged, 9 Dec 2026** |
 | [#9331](https://github.com/google-deepmind/formal-conjectures/pull/9331) | Erdős #482 — Palomar proof link for Stoll's explicit construction | **Merged, 9 Dec 2026** |
-| [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) | Erdős #138 — documentation correction to Berlekamp's van der Waerden bound | Reviewer-approved |
+| [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) | Erdős #138 — documentation correction to Berlekamp's van der Waerden bound | **Merged, 13 Dec 2026** |
+| [#10288](https://github.com/google-deepmind/formal-conjectures/pull/10288) | Erdős #573 — Palomar proof link for the C₄/C₅ variant | **Merged, 13 Dec 2026** |
+| [#10289](https://github.com/google-deepmind/formal-conjectures/pull/10289) | Erdős #69 — status and literature reference to Tao–Teräväinen | Open |
 
 [Live list of submissions](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop). The reviews include mathematical checks against cited sources and proof arguments. The Lean code and review histories are available in the individual pull requests. For the Palomar-linked contributions, the full proofs are in separate repositories, and the upstream declarations retain their existing `by sorry` stubs with links to the registered proofs.
 
-Selected external proof repositories: [Erdős #210](https://github.com/alpalbayrak91-boop/erdos210-palomar) · [Erdős #395](https://github.com/alpalbayrak91-boop/erdos395-palomar) · [MMS quadratic range](https://github.com/alpalbayrak91-boop/mms-quadratic-palomar) · [Erdős #482](https://github.com/alpalbayrak91-boop/erdos482-stoll-palomar) · [OEIS formalizations](https://github.com/alpalbayrak91-boop/fc-oeis-palomar). Repository proofs and registry checks are distinct from upstream merges; the six merged PRs register links to proofs rather than replacing the upstream `sorry` stubs.
+Selected external proof repositories: [Erdős #210](https://github.com/alpalbayrak91-boop/erdos210-palomar) · [Erdős #395](https://github.com/alpalbayrak91-boop/erdos395-palomar) · [MMS quadratic range](https://github.com/alpalbayrak91-boop/mms-quadratic-palomar) · [Erdős #482](https://github.com/alpalbayrak91-boop/erdos482-stoll-palomar) · [OEIS formalizations](https://github.com/alpalbayrak91-boop/fc-oeis-palomar). Repository proofs and registry checks are distinct from upstream merges; seven merged PRs register links to proofs rather than replacing the upstream `sorry` stubs; the eighth is a documentation correction.
 
 ### Erdős Problems community database
 
@@ -202,7 +204,7 @@ These are formalizations of known results; repository-level proof claims and reg
 | [Erdős #210, f(7) = 3](https://github.com/alpalbayrak91-boop/erdos210-seven-palomar) | Standalone Lean 4 proof of `erdos_210.variants.seven`; linked upstream in Formal Conjectures. |
 | [Erdős #395, sharpness](https://github.com/alpalbayrak91-boop/erdos395-sharp-palomar) | Lean 4 proof that the 1/n bound is sharp (`erdos_395.variants.sharp`); linked upstream in Formal Conjectures. |
 
-The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 12 December GitHub PR status check confirmed six merged and eleven open Formal Conjectures PRs, and two merged Erdős Problems database PRs. Direct OEIS page access was unsuccessful, but a subsequent JSON API check from the research VM confirmed public records for A400028, A400041, A400042, A402994 and A401861; A401861 still ends at n = 13.
+The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 14 December GitHub PR status check confirmed eight merged and eleven open Formal Conjectures PRs. The 12 December check verified two merged Erdős Problems database PRs. Direct OEIS page access was unsuccessful, but a subsequent JSON API check from the research VM confirmed public records for A400028, A400041, A400042, A402994 and A401861; A401861 still ends at n = 13.
 
 
 ## ProofGate independent rerun — 12 December 2026
