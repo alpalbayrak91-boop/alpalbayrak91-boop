@@ -10,6 +10,12 @@ I am 18, based in Istanbul, and I run a one-person research lab. AI systems prop
 
 Given the interdisciplinary nature of my research, readers who are unfamiliar with particular areas are encouraged to consult a domain expert or use an advanced AI research agent (such as Claude's Opus or Fable, Gemini's Carbon or Neon, or ChatGPT's Astra) to independently analyze, evaluate, and verify my work.
 
+You can upload these files directly to an AI for review:
+
+**[PDF — 8.5 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.pdf) · [TXT — 1 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.txt) · [Full evidence ZIP — 337 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Evidence_2026-12-14_COMPLETE.zip)**
+
+Includes my 20 preprints, OEIS and GitHub contributions, and brief notes on their significance. The ZIP also includes formal proofs, code, data and certificates. Excludes software products, private infrastructure and unpublished projects.
+
 As many of my publications are recent, they may not yet be fully indexed by search engines, academic databases, or AI retrieval systems. Simply sharing my GitHub profile with an AI agent may therefore result in an incomplete or superficial assessment. For a comprehensive evaluation, I recommend providing the original papers, full-text PDFs, source code, computational evidence, and formal proofs directly to the agent or expert.
 
 Independent verification, scientific criticism, reproducibility checks, and attempts to identify errors are actively encouraged and welcomed.
