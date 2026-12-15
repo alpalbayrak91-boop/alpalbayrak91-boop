@@ -85,13 +85,6 @@ Earlier version histories: [Erdős #272 (t(13) note)](https://doi.org/10.5281/ze
 
 For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pillon) and 8,644 (de Vallibus); references and scope are given in the corresponding preprint. For Zarankiewicz, see [J. Davies's result](https://github.com/jasondavies/zarankiewicz-numbers/commit/021ba59ef03eeaecfe8d1bc338ae0bdbd7e594d6), which gives `z(23,24;3,3) ≤ 232` and `z(24,24;3,3) = 240`.
 
-## Research Support & Acknowledgments
-
-I am grateful to the **Open Math OS team and the SAIR Foundation** for providing access to AI-assisted mathematical research tools and computational resources through the approved AlpLab Formal Math team. This is in-kind research support, not an endorsement of research results.
-
-AlpLab welcomes support for independent, open and reproducible research. Financial and in-kind contributions will be transparently acknowledged in relevant publications, subject to the applicable funding terms. Research conclusions remain independent of supporters.
-
-
 ## Contributions to open mathematics
 
 ### Open Math OS — approved research team
@@ -216,6 +209,19 @@ The repositories document their verification procedures. Their builds and regist
 ## ProofGate independent rerun — 12 December 2026
 
 A fresh shallow clone of public commit [`2d19ef7`](https://github.com/alpalbayrak91-boop/proofgate/commit/2d19ef79e3a9d3850d783e3e88e5add6cdd54bf3) was tested on the research VM (Python 3.11.2, pytest 7.2.1). The repository self-test reported 10/10 integration steps (63.28 ms, exit 0). Four selected test modules (`test_trajectory_difc_gate.py`, `test_ast_gate_v20_hardening.py`, `test_spec_diff_reward_hack_v3_hardened_gate.py`, `test_agent_eval_v3_hardened_gate.py`) reported 44 passed in 4.70 seconds (exit 0). This was a separate rerun of repository-authored tests, not an independent security evaluation, a full test-suite run, or external human peer review. No general security guarantee follows.
+
+
+## Research Support & Acknowledgments
+
+- **Open Math OS and the SAIR Foundation** — Thank you for providing AI inference and computational resources to the AlpLab Formal Math team.
+- **Enzonic** — Thank you for providing server infrastructure and hosting for my research websites:
+  - [AlpLab](https://alplab.enzonic.dev)
+  - [Alp Albayrak — personal website](https://alpalbayrak.enzonic.dev)
+  - [Erdős Small Values archive](https://erdos-small-values.enzonic.dev)
+
+This is in-kind research support, not an endorsement of research results.
+
+AlpLab welcomes support for independent, open and reproducible research. Financial and in-kind contributions will be transparently acknowledged in relevant publications, subject to the applicable funding terms. Research conclusions remain independent of supporters.
 
 
 <details>
