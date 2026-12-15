@@ -2,7 +2,7 @@
 
 <img align="right" src="assets/profile/portrait.webp" width="155" alt="Alp Albayrak" />
 
-I run AlpLab, an independent research lab.
+I run AlpLab, an independent research lab. Mostly extremal combinatorics and Lean 4, some computational neuroscience on public data, and the tools I needed along the way.
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate) · [Kaggle](https://www.kaggle.com/alpalbayrak)
 
