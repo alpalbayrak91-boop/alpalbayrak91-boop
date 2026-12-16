@@ -29,6 +29,17 @@ Independent verification, scientific criticism, reproducibility checks, and atte
 - Erdős Problems database: 2 merged contributions; two of my sequences were linked there by another contributor.
 - Open Math OS: approved research team.
 
+**External citations and research reuse — 16 December 2026**
+
+Four external research works contain eight references to six of my research outputs (five preprints and one Lean formalization), verified directly in the citing texts:
+
+- [Devin O’Keefe, Erdős #272 (14 Dec)](https://zenodo.org/records/25211062) — cites four of my preprints, including the small exact values, the computer-free inequality proof, and the structural classification.
+- [Samyak Jain, Erdős #272 (14 Dec)](https://github.com/samyakj5/erdos-272) — cites two of my preprints on exact small values and non-starred families.
+- [Samuil Petkov, Manickam–Miklós–Singhi conjecture (13 Dec)](https://hexagonmath.org/2612.01626v1) — cites my [Lean 4 formalization](https://delphi.science/r/palomar/PALOMAR-2026-12-05-000077) of the known quadratic-range theorem.
+- [Julian Brooks, Erdős–Gyárfás (15 Dec)](https://zenodo.org/records/25223765) — reuses my published graph design and data, reporting a cubic upper-bound improvement from 8,514 to 8,490 vertices.
+
+These are citations in preprints or technical notes, not peer-reviewed endorsements. The new solution claims and graph improvement have not been independently validated by this citation audit.
+
 **Three things to look at first**
 
 - *Graphs without cycles of length divisible by four are far from cubic.* A connected graph of maximum degree 3 with no such cycle satisfies 7e ≤ 10n − 7, and the bound is sharp. [Preprint](https://doi.org/10.5281/zenodo.24806973)
