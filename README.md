@@ -230,8 +230,6 @@ A fresh shallow clone of public commit [`2d19ef7`](https://github.com/alpalbayra
   - [Alp Albayrak — personal website](https://alpalbayrak.enzonic.dev)
   - [Erdős Small Values archive](https://erdos-small-values.enzonic.dev)
 
-This is in-kind research support, not an endorsement of research results.
-
 AlpLab welcomes support for independent, open and reproducible research. Financial and in-kind contributions will be transparently acknowledged in relevant publications, subject to the applicable funding terms. Research conclusions remain independent of supporters.
 
 
