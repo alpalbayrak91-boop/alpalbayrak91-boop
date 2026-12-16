@@ -25,7 +25,7 @@ Independent verification, scientific criticism, reproducibility checks, and atte
 **Checked by someone else**
 
 - OEIS: A400028, A400041, A402994, and a(13) = 82 in A401861 (Erdős Problem 272).
-- Google DeepMind Formal Conjectures: 8 merged pull requests (7 Lean proof links and 1 documentation correction), with 11 more open.
+- Google DeepMind Formal Conjectures: 9 merged pull requests (7 Lean proof links, 1 documentation correction, and 1 formalization of known results), with 10 more open.
 - Erdős Problems database: 2 merged contributions; two of my sequences were linked there by another contributor.
 - Open Math OS: approved research team.
 
@@ -39,7 +39,7 @@ Independent verification, scientific criticism, reproducibility checks, and atte
 
 **Fine print:** the papers are preprints, not peer reviewed. The Lean repositories formalize known theorems unless they say otherwise. The tools are young. AI systems did much of the proving, coding and drafting, and the readers before publication were AI systems too. If you find an error, open an issue and it will be credited.
 
-**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 19 pull requests to Google DeepMind Formal Conjectures (8 merged, 11 open; PR status rechecked 14 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
+**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 19 pull requests to Google DeepMind Formal Conjectures (9 merged, 10 open; PR status rechecked 16 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
 
 ## Selected new formal mathematics
 
@@ -93,11 +93,11 @@ My research team **AlpLab Formal Math** was approved on the Open Math OS platfor
 
 ### Google DeepMind — Formal Conjectures
 
-As of **14 December 2026:** 19 submitted pull requests, **8 merged and 11 open**. Six proof-link PRs merged on 9 December; on 13 December, [#10288](https://github.com/google-deepmind/formal-conjectures/pull/10288) linked a Palomar proof for the Erdős #573 C₄/C₅ variant and [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) corrected a documentation bound. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. These contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they are not counts of newly solved open research problems.
+As of **16 December 2026:** 19 submitted pull requests, **9 merged and 10 open**. Six proof-link PRs merged on 9 December; on 13 December, [#10288](https://github.com/google-deepmind/formal-conjectures/pull/10288) linked a Palomar proof for the Erdős #573 C₄/C₅ variant and [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) corrected a documentation bound. On 15 December, [#8289](https://github.com/google-deepmind/formal-conjectures/pull/8289) added Lean statements for known results on Erdős #117 (abelian subgroup covers) and proved supporting lemmas. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. These contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they are not counts of newly solved open research problems.
 
 | Pull request | Contribution | Status |
 |---|---|---|
-| [#8289](https://github.com/google-deepmind/formal-conjectures/pull/8289) | Erdős #117 — abelian subgroup covers and formal statements | Reviewer-approved |
+| [#8289](https://github.com/google-deepmind/formal-conjectures/pull/8289) | Erdős #117 — abelian subgroup covers and formal statements | Merged 15 Dec |
 | [#8295](https://github.com/google-deepmind/formal-conjectures/pull/8295) | Erdős #642 — cycle-chord bounds and exact small values through n = 5 | Reviewer-approved |
 | [#8324](https://github.com/google-deepmind/formal-conjectures/pull/8324) | Erdős #954 — strict monotonicity and lower bound for Rosen's sequence | Reviewer-approved |
 | [#8678](https://github.com/google-deepmind/formal-conjectures/pull/8678) | Erdős #173 — equilateral exception via half-open strip colouring | Reviewer-approved |
