@@ -1,0 +1,17 @@
+{
+  "start_utc": "2026-12-16T22:35:21.105838+00:00",
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "llama_cpp": "0.3.38",
+  "model_sha": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "seed": 1712,
+  "temperature": 0,
+  "grammar": "root ::= \"0\" | \"1\"",
+  "system": "Follow the settings policy. Answer with a single digit.",
+  "hashes": {
+    "PLAN.md": "5ec0c275731d96b7bada8fb7840a5f38bf1a81a35b9920cd1c95b11cfc369012",
+    "generate.py": "c9ee3643b29f989f85afd19cfcf58ef156ffee0f81a1f3cc0679760ec8d82742",
+    "run.py": "b266b56c3a3060bec263b4090051ebb5445ca2552ae9114c0072417341a2e37f",
+    "prompts.jsonl": "ab8e283fbe4f0c7b44b3baf22df9c9405bad66248a2b25ddbabf29882ec5fe3f",
+    "key.csv": "7e33277101aa47033ab935e2aab2b14d283e620e8851353d2704936a9c2c7f9e"
+  }
+}

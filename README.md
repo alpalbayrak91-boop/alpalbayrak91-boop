@@ -4,7 +4,7 @@
 
 I run AlpLab, an independent research lab. Mostly extremal combinatorics and Lean 4, some computational neuroscience on public data, and the tools I needed along the way.
 
-[ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate) · [Kaggle](https://www.kaggle.com/alpalbayrak)
+[ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate) · [Kaggle](https://www.kaggle.com/alpalbayrak) · [Sponsor this work](https://github.com/sponsors/alpalbayrak91-boop)
 
 **A Note for Readers and Reviewers**
 
@@ -230,7 +230,7 @@ A fresh shallow clone of public commit [`2d19ef7`](https://github.com/alpalbayra
   - [Alp Albayrak — personal website](https://alpalbayrak.enzonic.dev)
   - [Erdős Small Values archive](https://erdos-small-values.enzonic.dev)
 
-AlpLab welcomes support for independent, open and reproducible research. Financial and in-kind contributions will be transparently acknowledged in relevant publications, subject to the applicable funding terms. Research conclusions remain independent of supporters.
+[Support AlpLab on GitHub Sponsors](https://github.com/sponsors/alpalbayrak91-boop). Your support would help me keep examples runnable, reproduce reported bugs and document what each check can miss. For [OEIS A402994](https://oeis.org/A402994), I share code, witness graphs and certificates. For [ProofGate](https://github.com/alpalbayrak91-boop/proofgate), I build checks that help identify when an AI-generated Lean proof changes the original statement. Financial and in-kind contributions will be transparently acknowledged in relevant publications, subject to the applicable funding terms. Research conclusions remain independent of supporters.
 
 
 <details>
