@@ -2,34 +2,40 @@
 
 <img align="right" src="assets/profile/portrait.webp" width="155" alt="Alp Albayrak" />
 
-I run AlpLab, an independent research lab. Mostly extremal combinatorics and Lean 4, some computational neuroscience on public data, and the tools I needed along the way.
+AlpLab is a small independent lab for open mathematics. I work on Erdős problems and extremal combinatorics, and put what I can into Lean 4. AI systems do much of the proving and computing; I choose the problems, test the claims and decide what is released. Every paper comes with its code, data and proofs.
 
-[ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate) · [Kaggle](https://www.kaggle.com/alpalbayrak) · [Sponsor this work](https://github.com/sponsors/alpalbayrak91-boop)
+[ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [All papers on Zenodo](https://zenodo.org/communities/alp-albayrak) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [Kaggle](https://www.kaggle.com/alpalbayrak) · [Sponsor this work](https://github.com/sponsors/alpalbayrak91-boop)
 
-**A Note for Readers and Reviewers**
+**At a glance** (checked 18 December 2026)
 
-Given the interdisciplinary nature of my research, readers who are unfamiliar with particular areas are encouraged to consult a domain expert or use an advanced AI research agent (such as Claude's Opus or Fable, Gemini's Carbon or Neon, or ChatGPT's Astra) to independently analyze, evaluate, and verify my work.
+- **20 preprints** on [Zenodo](https://zenodo.org/communities/alp-albayrak), each with its code and data.
+- **Five OEIS entries:** four sequences I contributed ([A400028](https://oeis.org/A400028), [A400041](https://oeis.org/A400041), [A400042](https://oeis.org/A400042), [A402994](https://oeis.org/A402994)) and two new terms, a(13) and a(15), of [A401861](https://oeis.org/A401861).
+- **9 pull requests merged** into Google DeepMind's [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop), with 10 more open, and 2 merged into the [Erdős Problems](https://github.com/teorth/erdosproblems) database.
+- **Approved research team** on Open Math OS, as AlpLab Formal Math.
+- Other researchers have begun to build on these results: [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 cites four of my papers. More examples are listed below.
+- Outside mathematics: a Kaggle bronze medal in Enveda CASMI 2026 (726th of 7,275 teams).
 
-You can upload these files directly to an AI for review:
+**Three results to look at first**
 
-**[PDF — 8.5 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.pdf) · [TXT — 1 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.txt) · [Full evidence ZIP — 337 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Evidence_2026-12-14_COMPLETE.zip)**
+- **Graphs with no cycle of length divisible by four** (version 2.0, 17 December 2026). A theorem of Dean, Lesniak and Saito says that a graph in which every vertex has degree at least 2, and at most two have degree exactly 2, must contain such a cycle. This paper measures how many vertices of degree 2 are really needed: a 2-connected graph with n vertices, t of them of degree 2, and no such cycle satisfies n ≤ 5t − 7. The proof uses no computer search. New examples reach n = 4t − 3 for every t ≥ 4, so the exact answer now lies in a narrow band. [Preprint](https://doi.org/10.5281/zenodo.25335467)
+- **Erdős Problem 272.** The exact values [t(13) = 82](https://doi.org/10.5281/zenodo.24780738) and [t(15) = 109](https://doi.org/10.5281/zenodo.24894954), both now in the OEIS (t(14) = 95 was found a day earlier, independently, by J. Bie), and a [computer-free proof](https://doi.org/10.5281/zenodo.24899950) of the one computer-assisted step in Yang's theorem on starred families.
+- **[Erdős Small Values](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler).** Exact small values for several Erdős problems, with solvers, witnesses and Lean proofs. The OEIS sequences above grew out of this work.
 
-Includes my 20 preprints, OEIS and GitHub contributions, and brief notes on their significance. The ZIP also includes formal proofs, code, data and certificates. Excludes software products, private infrastructure and unpublished projects.
+**Working on now:** whether 4t − 3 is the exact answer in the mod 4 problem; the largest families with no common element in Problem 272; certificates that let anyone replay an exhaustive search.
 
-As many of my publications are recent, they may not yet be fully indexed by search engines, academic databases, or AI retrieval systems. Simply sharing my GitHub profile with an AI agent may therefore result in an incomplete or superficial assessment. For a comprehensive evaluation, I recommend providing the original papers, full-text PDFs, source code, computational evidence, and formal proofs directly to the agent or expert.
+**Reading this with an AI?** Recent papers may not be indexed yet, so an AI research agent given only this link can miss them. Give it the [portfolio PDF (8.5 MB)](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.pdf) or the [plain text (1 MB)](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.txt) instead: the papers in one file, with a short note on what each one claims (snapshot of 14 December; the mod 4 paper has since moved to version 2.0). The [full evidence archive (337 MB)](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Evidence_2026-12-14_COMPLETE.zip) adds formal proofs, code, data and certificates. Independent checks and criticism are welcome. If you find an error, open an issue and it will be credited.
 
-Independent verification, scientific criticism, reproducibility checks, and attempts to identify errors are actively encouraged and welcomed.
+**Support this work**
 
-**Contact:** [alpalbayrak91@gmail.com](mailto:alpalbayrak91@gmail.com)
+AlpLab is independent, with no institution behind it. If you find this work worthwhile, there are two ways to help:
 
-**Checked by someone else**
+- **[GitHub Sponsors](https://github.com/sponsors/alpalbayrak91-boop).** Any amount helps keep the searches and Lean builds running.
+- **Compute, hardware or cloud credits.** Write to [alpalbayrak91@gmail.com](mailto:alpalbayrak91@gmail.com).
 
-- OEIS: A400028, A400041, A402994, and a(13) = 82 in A401861 (Erdős Problem 272).
-- Google DeepMind Formal Conjectures: 9 merged pull requests (7 Lean proof links, 1 documentation correction, and 1 formalization of known results), with 10 more open.
-- Erdős Problems database: 2 merged contributions; two of my sequences were linked there by another contributor.
-- Open Math OS: approved research team.
+Supporters are named in the acknowledgments of the papers, in the repositories and on this page, and I am glad to write up, with real measurements, what their support made possible. Research conclusions stay independent of supporters. With thanks to Open Math OS and the SAIR Foundation, and to Enzonic, for their support so far.
 
-**External citations and research reuse — 17 December 2026**
+
+## External citations and research reuse — 17 December 2026
 
 Selected references and examples of reuse, checked in the citing texts:
 
@@ -41,18 +47,6 @@ Selected references and examples of reuse, checked in the citing texts:
 
 These are citations in preprints or technical notes, not peer-reviewed endorsements. The new solution claims and graph improvement have not been independently validated by this citation audit.
 
-**Three things to look at first**
-
-- *Graphs without cycles of length divisible by four are far from cubic.* A connected graph of maximum degree 3 with no such cycle satisfies 7e ≤ 10n − 7, and the bound is sharp. [Preprint](https://doi.org/10.5281/zenodo.24806973)
-- *Erdős Problem 272.* [t(13) = 82](https://doi.org/10.5281/zenodo.24780738), then [t(14) = 95 and t(15) = 109](https://doi.org/10.5281/zenodo.24894954) (t(14) was found a day earlier, independently, by J. Bie), and a [computer-free proof](https://doi.org/10.5281/zenodo.24899950) of the one computer-assisted step in Yang's theorem on starred families.
-- [erdos-kucuk-degerler](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler): exact small values for Erdős problems, with solvers, witnesses and Lean proofs.
-
-**Working on now:** the mod 4 conjecture for graphs of any degree; the upper bound in Problem 272 for families with no common element; certificates that let anyone replay an exhaustive search.
-
-**Fine print:** the papers are preprints, not peer reviewed. The Lean repositories formalize known theorems unless they say otherwise. The tools are young. AI systems did much of the proving, coding and drafting, and the readers before publication were AI systems too. If you find an error, open an issue and it will be credited.
-
-**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 19 pull requests to Google DeepMind Formal Conjectures (9 merged, 10 open; PR status rechecked 16 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
-
 ## Selected new formal mathematics
 
 - [Erdős #141](https://github.com/alpalbayrak91-boop/erdos141-palomar): consecutive-prime arithmetic progressions of lengths 3–10, with a 93-digit witness and explicit certificates.
@@ -61,9 +55,9 @@ These are citations in preprints or technical notes, not peer-reviewed endorseme
 
 These are formalizations of known results; registry acceptance and upstream merges are separate statuses. See the detailed verification notes below.
 
-## Research outputs — 21 Zenodo records
+## Research outputs — 22 Zenodo records
 
-**21 DOI-backed records: 20 preprints + 1 research data/code archive.** These are distinct records (some are follow-up papers), not counts of independent discoveries or versions. **The papers are preprints, not peer-reviewed journal publications.** The record list and latest versions were checked against the Zenodo API on 13 December 2026. The significance column describes the scope of the reported contributions, not independently assessed research impact.
+**22 DOI-backed records: 20 preprints + 2 research software/data archives.** These are distinct records (some are follow-up papers), not counts of independent discoveries or versions. **The papers are preprints, not peer-reviewed journal publications.** The record list and latest versions were checked against the Zenodo API on 13 December 2026; the record count was rechecked on 18 December 2026, and the second archive is the risky-choice-compact-formula software record. The significance column describes the scope of the reported contributions, not independently assessed research impact.
 
 ### Publications and research archives
 
@@ -83,7 +77,7 @@ These are formalizations of known results; registry acceptance and upstream merg
 | **The Euler characteristic of the complex of arithmetic progressions in a punctured interval** | Derives formulas for the reduced Euler characteristic in terms of summatory Mertens functions, with one- and two-puncture special cases. Exact computations report the first positive central-puncture value at N = 20,893 and six sign changes below 60,000. | **Combinatorial topology and arithmetic.** Connects arithmetic-progression posets to Möbius/Mertens sums; asymptotic sign changes and homotopy questions remain open. | [v1, 6 Dec 2026](https://doi.org/10.5281/zenodo.24898944) · code and results in record |
 | **The value e(19,10) = 129 in Erdős Problem #600** | Reports the exact value with a 19-vertex, 128-edge witness for the lower bound and a degree/symmetry reduction to SAT for the upper bound. The DRAT UNSAT proof was checked with `drat-trim`, and the computation was repeated on a separate machine. | **Certificate-backed finite extremal result.** Extends exact knowledge for r = 10, not a solution of the general asymptotic problem. | [v1.0, 2 Dec 2026](https://doi.org/10.5281/zenodo.24753308) · CNF, DRAT, witness, logs and checksums in record |
 | **The value t(13) = 82 in Erdős Problem #272 and families with no common element** | Exhaustive search with two separately written programs gives `t(13) = 82`, and the maximum size of a family with no common element is `C(N,2) + 1` for `3 ≤ N ≤ 13`. For every `N`, each element of such a family lies in at most `C(N,2)` members (proved in the note, using two lemmas of Z. Yang). The earlier search produces no proof certificate; see the 6 December follow-up above for the reported N = 14 and 15 results. | **Earlier exact case and a general structural bound.** Recorded in [OEIS A401861](https://oeis.org/A401861) (approved 4 Dec 2026); followed by the N = 14 and 15 and computer-free staircase preprints above. | [v1.0, 3 Dec 2026](https://doi.org/10.5281/zenodo.24780738) · code and logs in the record · [Lean 4 proofs](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/formal/erdos272) of the lower bound `t(13) ≥ 82`, of the `C(N,2) + 1` construction and of the degree bound (compiled in CI against the formal-conjectures definitions; the upper bounds are not formalized) |
-| **Graphs without cycles of length divisible by four are far from cubic** | A connected subcubic graph with no cycle of length divisible by four satisfies `7e ≤ 10n − 7`; the exact extremal edge count is `floor(10n/7) − 1` for `n ≥ 6`. Version 1.3 proves `5e ≤ 7n − 4` for 2-connected subcubic graphs, with equality for exactly seven graphs (orders 7, 12 and 17), classifies nine near-extremal 2-connected graphs and establishes the weighted conjecture for total degree excess `X = 1`. The general degree-deviation theorem remains in place. The proofs use structural reductions and computer checks of cubic polyhedral graphs through order 28. | **Sharp structural extremal theorems.** Quantifies how far mod-4-cycle-free graphs must be from cubic, and strengthens the result for 2-connected graphs with an equality classification. | [v1.3, 4 Dec 2026](https://doi.org/10.5281/zenodo.24806973) · [All versions](https://doi.org/10.5281/zenodo.24741650) |
+| **Graphs without cycles of length divisible by four are far from cubic** | **Version 2.0 (17 December 2026)** proves that a 2-connected graph with `n` vertices, `t` of them of degree 2, and no cycle of length divisible by four satisfies `n ≤ 5t − 7`, without computer search, and gives examples with `n = 4t − 3` for every `t ≥ 4`; the largest orders for `t = 3, 4, 5` are 8, 13 and 17, and for `t ≥ 6` the largest order lies between `4t − 3` and `5t − 8`. The weighted inequality `7e ≤ 10n + 4X − 7`, a conjecture in versions 1.0–1.3, is now proved. The two new sections were read by AI systems acting as referees, not yet by a human expert. Earlier versions: A connected subcubic graph with no cycle of length divisible by four satisfies `7e ≤ 10n − 7`; the exact extremal edge count is `floor(10n/7) − 1` for `n ≥ 6`. Version 1.3 proves `5e ≤ 7n − 4` for 2-connected subcubic graphs, with equality for exactly seven graphs (orders 7, 12 and 17), classifies nine near-extremal 2-connected graphs and establishes the weighted conjecture for total degree excess `X = 1`. The general degree-deviation theorem remains in place. The proofs use structural reductions and computer checks of cubic polyhedral graphs through order 28. | **Sharp structural extremal theorems.** Quantifies how far mod-4-cycle-free graphs must be from cubic, and strengthens the result for 2-connected graphs with an equality classification. | [v2.0, 17 Dec 2026](https://doi.org/10.5281/zenodo.25335467) · [v1.3, 4 Dec 2026](https://doi.org/10.5281/zenodo.24806973) · [All versions](https://doi.org/10.5281/zenodo.24741650) |
 | **Vertex-replacement constructions avoiding power-of-two cycles** | An explicit cubic graph establishes the upper bound `f(6) ≤ 8,514` in the Erdős–Gyárfás setting, with gadget and obstruction results. This is a finite upper-bound construction, not a resolution of the full conjecture. | **Finite extremal construction.** Improves the previously reported upper bounds for avoiding cycles of lengths 4, 8, 16, 32 and 64; the construction and gadget obstructions inform further searches, not the full conjecture. | [v1.2, 2 Dec 2026](https://doi.org/10.5281/zenodo.24735880) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/adaylar/s5_erdos_gyarfas_f6_8538) |
 | **Small values and explicit constructions for Erdős Problem #585** | Exact values for orders 11–14, bounds for order 15, and explicit constructions for graphs without two edge-disjoint cycles on the same vertex set. Version 1.1 reports an infinite-family construction and a linear lower bound. | **Certified finite extremal results and reusable constructions.** Supplies exact small orders, explicit certificates and new lower-bound families; the known asymptotic scale is not improved. | [v1.1, 2 Dec 2026](https://doi.org/10.5281/zenodo.24736092) · [Repository](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/main/papers/e585) |
 | **Average-mixing Braess chords in trees** | A complete census up to order 15 and a twin-arm theorem for average transfer in continuous-time quantum walks. | **Spectral graph theory and quantum transport.** Links a large chord census with analytical twin/twin-arm criteria, offering a mechanism for when added edges fail to improve long-time transfer. | [v1.0, 2 Dec 2026](https://doi.org/10.5281/zenodo.24736200) · [Repository](https://github.com/alpalbayrak91-boop/spectral-braess-trees/tree/main/amb_chords) |
@@ -150,8 +144,8 @@ The public OEIS JSON search API was successfully rechecked on 12 December 2026 f
 - **[A400028](https://oeis.org/A400028)** — published sequence associated with Erdős #600 (r = 2), 30 November 2026.
 - **[A400041](https://oeis.org/A400041)** — published sequence associated with Erdős #642, 4 December 2026.
 - **[A402994](https://oeis.org/A402994)** — published 7 December 2026 (editor Sean A. Irvine); maximum number of edges in an n-vertex graph without two edge-disjoint cycles on the same vertex set (Erdős #585), with values through n = 14. See [preprint](https://doi.org/10.5281/zenodo.24736092), [issue #563](https://github.com/teorth/erdosproblems/issues/563), and [third-party PR #727](https://github.com/teorth/erdosproblems/pull/727).
-- **[A400042](https://oeis.org/A400042)** — public sequence record associated with Erdős #983, confirmed accessible through the OEIS JSON search API on 12 December 2026. Exact editorial publication date and contributor attribution were not independently checked.
-- **[A401861](https://oeis.org/A401861)** (Erdős #272) — extension `a(13) = 82` approved and published on **4 December 2026**, credited to Alp Albayrak. The lower bound follows from Szabó’s construction; the upper bound is obtained by exhaustive search with two separately written programs. [Research preprint](https://doi.org/10.5281/zenodo.24780738). A subsequent extension through `n = 15` was submitted on 6 December; the public OEIS JSON record on 12 December still ends at n = 13, so the extension is not counted as published. The separate [6 December preprint](https://doi.org/10.5281/zenodo.24894954) reports the values at `n = 14, 15`.
+- **[A400042](https://oeis.org/A400042)** — public sequence record associated with Erdős #983, confirmed accessible through the OEIS JSON search API on 12 December 2026. Exact editorial publication date and contributor attribution were not independently checked. **Update, 18 December 2026:** the OEIS page lists the sequence as approved, with the author line "Alp Albayrak, Nov 23 2026".
+- **[A401861](https://oeis.org/A401861)** (Erdős #272) — extension `a(13) = 82` approved and published on **4 December 2026**, credited to Alp Albayrak. The lower bound follows from Szabó’s construction; the upper bound is obtained by exhaustive search with two separately written programs. [Research preprint](https://doi.org/10.5281/zenodo.24780738). A subsequent extension through `n = 15` was submitted on 6 December; the public OEIS JSON record on 12 December still ends at n = 13, so the extension is not counted as published. The separate [6 December preprint](https://doi.org/10.5281/zenodo.24894954) reports the values at `n = 14, 15`. **Update, 18 December 2026:** the OEIS page now runs through `n = 15`, with `a(13)` and `a(15)` credited to Alp Albayrak and `a(14)` to Joshua Bie.
 - [OEIS contributor page](https://oeis.org/wiki/User:Alp_Albayrak).
 
 ## Computational neuroscience — preprints and ongoing research
@@ -221,6 +215,36 @@ The repositories document their verification procedures. Their builds and regist
 ## ProofGate independent rerun — 12 December 2026
 
 A fresh shallow clone of public commit [`2d19ef7`](https://github.com/alpalbayrak91-boop/proofgate/commit/2d19ef79e3a9d3850d783e3e88e5add6cdd54bf3) was tested on the research VM (Python 3.11.2, pytest 7.2.1). The repository self-test reported 10/10 integration steps (63.28 ms, exit 0). Four selected test modules (`test_trajectory_difc_gate.py`, `test_ast_gate_v20_hardening.py`, `test_spec_diff_reward_hack_v3_hardened_gate.py`, `test_agent_eval_v3_hardened_gate.py`) reported 44 passed in 4.70 seconds (exit 0). This was a separate rerun of repository-authored tests, not an independent security evaluation, a full test-suite run, or external human peer review. No general security guarantee follows.
+
+
+## Portfolio files and earlier profile summary
+
+Kept from the profile as it stood on 13–16 December 2026. The counts in this section are of those dates; current figures are at the top of the page.
+
+**A Note for Readers and Reviewers**
+
+Given the interdisciplinary nature of my research, readers who are unfamiliar with particular areas are encouraged to consult a domain expert or use an advanced AI research agent (such as Claude's Opus or Fable, Gemini's Carbon or Neon, or ChatGPT's Astra) to independently analyze, evaluate, and verify my work.
+
+You can upload these files directly to an AI for review:
+
+**[PDF — 8.5 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.pdf) · [TXT — 1 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Portfolio_2026-12-14.txt) · [Full evidence ZIP — 337 MB](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Evidence_2026-12-14_COMPLETE.zip)**
+
+Includes my 20 preprints, OEIS and GitHub contributions, and brief notes on their significance. The ZIP also includes formal proofs, code, data and certificates. Excludes software products, private infrastructure and unpublished projects.
+
+As many of my publications are recent, they may not yet be fully indexed by search engines, academic databases, or AI retrieval systems. Simply sharing my GitHub profile with an AI agent may therefore result in an incomplete or superficial assessment. For a comprehensive evaluation, I recommend providing the original papers, full-text PDFs, source code, computational evidence, and formal proofs directly to the agent or expert.
+
+Independent verification, scientific criticism, reproducibility checks, and attempts to identify errors are actively encouraged and welcomed.
+
+**Checked by someone else**
+
+- OEIS: A400028, A400041, A402994, and a(13) = 82 in A401861 (Erdős Problem 272).
+- Google DeepMind Formal Conjectures: 9 merged pull requests (7 Lean proof links, 1 documentation correction, and 1 formalization of known results), with 10 more open.
+- Erdős Problems database: 2 merged contributions; two of my sequences were linked there by another contributor.
+- Open Math OS: approved research team.
+
+**Fine print:** the papers are preprints, not peer reviewed. The Lean repositories formalize known theorems unless they say otherwise. The tools are young. AI systems did much of the proving, coding and drafting, and the readers before publication were AI systems too. If you find an error, open an issue and it will be credited.
+
+**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 19 pull requests to Google DeepMind Formal Conjectures (9 merged, 10 open; PR status rechecked 16 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
 
 
 ## Research Support & Acknowledgments
