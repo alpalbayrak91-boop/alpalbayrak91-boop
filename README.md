@@ -10,7 +10,7 @@ AlpLab is a small independent research lab in Istanbul. It works in three fields
 
 - **22 records on [Zenodo](https://zenodo.org/communities/alp-albayrak):** 20 preprints (15 in mathematics, 4 in neuroscience, 1 in psychology) and 2 software or data archives, each with its code and data. None is peer reviewed.
 - **OEIS** (the integer-sequence encyclopedia): three sequences I contributed are approved ([A400028](https://oeis.org/A400028), [A400041](https://oeis.org/A400041), [A402994](https://oeis.org/A402994)). A fourth, [A400042](https://oeis.org/A400042), is still marked "unreviewed" and carries an open editor's question about whether it duplicates an existing sequence, so I do not count it as accepted. I also contributed the terms a(13) and a(15) of [A401861](https://oeis.org/A401861).
-- **9 pull requests merged** into Google DeepMind's [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop), with 10 more open, and 2 merged into the [Erdős Problems](https://github.com/teorth/erdosproblems) database. Most are links to Lean proofs of known results, not new theorems.
+- **11 pull requests merged** into Google DeepMind's [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop), with 11 more open, and 2 merged into the [Erdős Problems](https://github.com/teorth/erdosproblems) database. Most are links to Lean proofs of known results, not new theorems.
 - **Approved research team** on Open Math OS, as AlpLab Formal Math.
 - **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), a Wolfram MathWorld entry that cites my Lean formalization of a known bound, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. Details and caveats are [below](#external-citations-and-research-reuse--19-december-2026).
 - **Software:** a few open-source tools, listed further down. The newest is [Receipts for Jira](https://github.com/alpalbayrak91-boop/receipts-for-jira), written for the Codegeist 2026 hackathon.
@@ -106,7 +106,7 @@ My research team **AlpLab Formal Math** was approved on the Open Math OS platfor
 
 ### Google DeepMind — Formal Conjectures
 
-As of **19 December 2026** (counts and merge dates rechecked on GitHub; the review labels in the table were not rechecked): 19 submitted pull requests, **9 merged and 10 open**. Six proof-link PRs merged on 9 December; on 13 December, [#10288](https://github.com/google-deepmind/formal-conjectures/pull/10288) linked a Palomar proof for the Erdős #573 C₄/C₅ variant and [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) corrected a documentation bound. On 15 December, [#8289](https://github.com/google-deepmind/formal-conjectures/pull/8289) added Lean statements for known results on Erdős #117 (abelian subgroup covers) and proved supporting lemmas. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. These contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they are not counts of newly solved open research problems.
+As of **20 December 2026**: 22 submitted pull requests, **11 merged and 11 open** (GitHub counts; older review labels below were not rechecked). Six proof-link PRs merged on 9 December; on 13 December, [#10288](https://github.com/google-deepmind/formal-conjectures/pull/10288) linked a Palomar proof for the Erdős #573 C₄/C₅ variant and [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) corrected a documentation bound. On 15 December, [#8289](https://github.com/google-deepmind/formal-conjectures/pull/8289) added Lean statements for known results on Erdős #117 (abelian subgroup covers) and proved supporting lemmas. The two latest merges link my Lean formalizations of the known Chung–Gyárfás–Tuza–Trotter bound for Erdős #934 (`t = 2`) and Smith’s 1995 counterexample for Erdős #1198. Approval of an open PR is not upstream acceptance, and neither a merge nor a GitHub review constitutes academic peer review. These contributions include formal statements, machine-checked proofs of known results, reusable Lean lemmas, Palomar proof links, and a documentation correction; they are not counts of newly solved open research problems.
 
 | Pull request | Contribution | Status |
 |---|---|---|
@@ -129,10 +129,13 @@ As of **19 December 2026** (counts and merge dates rechecked on GitHub; the revi
 | [#9402](https://github.com/google-deepmind/formal-conjectures/pull/9402) | Erdős #138 — documentation correction to Berlekamp's van der Waerden bound | **Merged, 13 Dec 2026** |
 | [#10288](https://github.com/google-deepmind/formal-conjectures/pull/10288) | Erdős #573 — Palomar proof link for the C₄/C₅ variant | **Merged, 13 Dec 2026** |
 | [#10289](https://github.com/google-deepmind/formal-conjectures/pull/10289) | Erdős #69 — status and literature reference to Tao–Teräväinen | Open |
+| [#10844](https://github.com/google-deepmind/formal-conjectures/pull/10844) | Erdős #934 — Lean proof link for the known `t = 2` bound, sharp for even maximum degree | **Merged, 19 Dec 2026 (UTC)** |
+| [#10845](https://github.com/google-deepmind/formal-conjectures/pull/10845) | Erdős #1198 — Lean proof link for Smith’s 1995 counterexample | **Merged, 19 Dec 2026 (UTC)** |
+| [#10895](https://github.com/google-deepmind/formal-conjectures/pull/10895) | Erdős #633 — Palomar proof link for the sufficient condition for simili-cuttability | Open |
 
 [Live list of submissions](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop). The reviews include mathematical checks against cited sources and proof arguments. The Lean code and review histories are available in the individual pull requests. For the Palomar-linked contributions, the full proofs are in separate repositories, and the upstream declarations retain their existing `by sorry` stubs with links to the registered proofs.
 
-Selected external proof repositories: [Erdős #210](https://github.com/alpalbayrak91-boop/erdos210-palomar) · [Erdős #395](https://github.com/alpalbayrak91-boop/erdos395-palomar) · [MMS quadratic range](https://github.com/alpalbayrak91-boop/mms-quadratic-palomar) · [Erdős #482](https://github.com/alpalbayrak91-boop/erdos482-stoll-palomar) · [OEIS formalizations](https://github.com/alpalbayrak91-boop/fc-oeis-palomar). Repository proofs and registry checks are distinct from upstream merges; seven merged PRs register links to proofs rather than replacing the upstream `sorry` stubs; the eighth is a documentation correction.
+Selected external proof repositories: [Erdős #210](https://github.com/alpalbayrak91-boop/erdos210-palomar) · [Erdős #395](https://github.com/alpalbayrak91-boop/erdos395-palomar) · [MMS quadratic range](https://github.com/alpalbayrak91-boop/mms-quadratic-palomar) · [Erdős #482](https://github.com/alpalbayrak91-boop/erdos482-stoll-palomar) · [OEIS formalizations](https://github.com/alpalbayrak91-boop/fc-oeis-palomar). Repository proofs and registry checks are distinct from upstream merges; nine merged PRs add links to proofs rather than replacing upstream `sorry` stubs. The other two are a documentation correction and a formalization of known results.
 
 ### Erdős Problems community database
 
@@ -222,7 +225,7 @@ These are formalizations of known results; repository-level proof claims and reg
 | [Erdős #210, f(7) = 3](https://github.com/alpalbayrak91-boop/erdos210-seven-palomar) | Standalone Lean 4 proof of `erdos_210.variants.seven`; linked upstream in Formal Conjectures. |
 | [Erdős #395, sharpness](https://github.com/alpalbayrak91-boop/erdos395-sharp-palomar) | Lean 4 proof that the 1/n bound is sharp (`erdos_395.variants.sharp`); linked upstream in Formal Conjectures. |
 
-The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 14 December GitHub PR status check confirmed eight merged and eleven open Formal Conjectures PRs; this has since changed to nine merged and ten open (checked 19 December). The 12 December check verified two merged Erdős Problems database PRs. A401861 now runs to n = 15 (checked 19 December).
+The repositories document their verification procedures. Their builds and registry acceptance were not independently rechecked for this profile update. The 20 December GitHub status check confirmed 11 merged and 11 open Formal Conjectures PRs. The 12 December check verified two merged Erdős Problems database PRs. A401861 now runs to n = 15 (checked 19 December).
 
 
 ## ProofGate independent rerun — 12 December 2026
@@ -251,13 +254,13 @@ Independent verification, scientific criticism, reproducibility checks, and atte
 **Checked by someone else**
 
 - OEIS: A400028, A400041, A402994, and a(13) = 82 in A401861 (Erdős Problem 272).
-- Google DeepMind Formal Conjectures: 9 merged pull requests (7 Lean proof links, 1 documentation correction, and 1 formalization of known results), with 10 more open.
+- Google DeepMind Formal Conjectures: 11 merged pull requests (9 Lean proof-link PRs, 1 documentation correction, and 1 formalization of known results), with 11 more open.
 - Erdős Problems database: 2 merged contributions; two of my sequences were linked there by another contributor.
 - Open Math OS: approved research team.
 
 **Fine print:** the papers are preprints, not peer reviewed. The Lean repositories formalize known theorems unless they say otherwise. The tools are young. AI systems did much of the proving, coding and drafting, and the readers before publication were AI systems too. If you find an error, open an issue and it will be credited.
 
-**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 19 pull requests to Google DeepMind Formal Conjectures (9 merged, 10 open; PR status rechecked 16 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
+**Research snapshot (13 December 2026):** 21 Zenodo records (20 preprints and one research software/data archive); 22 pull requests to Google DeepMind Formal Conjectures (11 merged, 11 open; PR status rechecked 20 December); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
 
 
 ## Research Support & Acknowledgments
