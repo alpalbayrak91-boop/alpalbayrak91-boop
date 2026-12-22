@@ -1,0 +1,8 @@
+Personal Portrait Assets Notice
+
+Copyright (c) 2026 Alp Albayrak. All rights reserved.
+
+The personal photographs in this directory (portrait.webp, casual-01.webp,
+casual-02.webp) are excluded from the repository MIT License and may not be
+reused, redistributed, or used to train models without explicit written
+permission from Alp Albayrak.
