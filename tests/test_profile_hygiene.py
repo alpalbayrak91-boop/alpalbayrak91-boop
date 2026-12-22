@@ -5,14 +5,25 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 class TestProfileHygiene(unittest.TestCase):
-    def test_license_and_portrait_notice_present(self):
+    def test_license_and_portrait_notice_cover_all_profile_assets(self):
         lic = (ROOT / "LICENSE").read_text(encoding="utf-8")
         self.assertIn("MIT License", lic)
-        notice = (ROOT / "assets" / "profile" / "NOTICE.txt").read_text(encoding="utf-8")
+        profile_dir = ROOT / "assets" / "profile"
+        notice = (profile_dir / "NOTICE.txt").read_text(encoding="utf-8")
         self.assertIn("All rights reserved", notice)
+        asset_files = [
+            p.name for p in sorted(profile_dir.iterdir())
+            if p.is_file() and p.name != "NOTICE.txt"
+        ]
+        self.assertGreater(len(asset_files), 0)
+        for fname in asset_files:
+            self.assertIn(fname, notice, f"{fname} must be explicitly listed in assets/profile/NOTICE.txt")
 
-    def test_no_known_private_404_links_in_readme(self):
+    def test_readme_license_section_and_no_private_404_links(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("## License", readme)
+        self.assertIn("assets/profile/NOTICE.txt", readme)
+        self.assertIn("10.5281/zenodo.25422221", readme)
         for dead in (
             "alpalbayrak91-boop/wonderkid-forge",
             "alpalbayrak91-boop/tastetwin",
