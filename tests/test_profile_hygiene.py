@@ -37,5 +37,20 @@ class TestProfileHygiene(unittest.TestCase):
         self.assertIn("A403585", readme)
 
 
+
+    def test_latest_zenodo_versions_and_five_approved_oeis(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for latest_doi in (
+            "10.5281/zenodo.25454247",
+            "10.5281/zenodo.25442242",
+            "10.5281/zenodo.25423413",
+            "10.5281/zenodo.25528373",
+        ):
+            self.assertIn(latest_doi, readme)
+        self.assertIn("A403586", readme)
+        self.assertIn("alpalbayrak91-boop/knownwrong", readme)
+        self.assertNotIn("3MZ4LSPP", readme)
+
+
 if __name__ == "__main__":
     unittest.main()
