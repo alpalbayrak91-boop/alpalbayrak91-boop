@@ -4,6 +4,8 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
 
+> **Archival note (24 December 2026):** This file retains the 11–12 December 2026 research snapshot. For the current 24 December 2026 inventory (23 Zenodo records, 12 merged and 11 open Formal Conjectures PRs, and updated OEIS statuses), see [`README.md`](README.md).
+
 **Research snapshot (11 December 2026):** 18 Zenodo records (17 preprints and one research software/data archive); 17 pull requests to Google DeepMind Formal Conjectures (6 merged, 11 open, all with approving reviews); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
 
 ## Research outputs — 18 Zenodo records
@@ -127,7 +129,7 @@ These are research and engineering tools, not guarantees of security. A passing 
 | **[Risky Choice](https://github.com/alpalbayrak91-boop/risky-choice-compact-formula)** | Compact 8- and 12-parameter models of aggregate binary risky choice, with evaluation on choices13k and CPC18; a technical note, not a peer-reviewed paper. |
 | **[Erdős #642 formalization](https://github.com/alpalbayrak91-boop/erdos642-ces)** · **[Green #24 formalization](https://github.com/alpalbayrak91-boop/green24-lower-hl-palomar)** | Lean formalizations of known bounds, not claims to have solved the original open problems. |
 
-Other builds: [TasteTwin](https://github.com/alpalbayrak91-boop/tastetwin) · [Flow ShotSpec Studio](https://alpalbayrak91-boop.github.io/flow-shotspec-studio/) · [AlpLab interactive showcases](https://alpalbayrak91-boop.github.io/alplab-vitrin/).
+Other resources: [AlpLab website](https://alplab.enzonic.dev/en/) · [knownwrong](https://github.com/alpalbayrak91-boop/knownwrong) · [Receipts for Jira](https://github.com/alpalbayrak91-boop/receipts-for-jira).
 
 ## Research standards and transparency
 
