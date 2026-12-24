@@ -52,5 +52,23 @@ class TestProfileHygiene(unittest.TestCase):
         self.assertNotIn("3MZ4LSPP", readme)
 
 
+
+    def test_research_md_no_dead_404_links_and_readme_pr_oeis_consistency(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        research = (ROOT / "RESEARCH.md").read_text(encoding="utf-8")
+        for dead in (
+            "alpalbayrak91-boop/wonderkid-forge",
+            "alpalbayrak91-boop/tastetwin",
+            "alpalbayrak91-boop.github.io/flow-shotspec-studio",
+            "alpalbayrak91-boop.github.io/alplab-vitrin",
+        ):
+            self.assertNotIn(dead, research)
+        self.assertIn("five sequences I contributed are approved/published", readme)
+        self.assertNotIn("six sequences I contributed are approved", readme)
+        self.assertIn("12 merged and 11 open pull requests", readme)
+        self.assertIn("formal-conjectures/pull/11712", readme)
+        self.assertIn("prereg/wp1_lean4_repair_ablation_v17", readme)
+
+
 if __name__ == "__main__":
     unittest.main()
