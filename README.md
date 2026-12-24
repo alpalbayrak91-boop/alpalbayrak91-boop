@@ -9,10 +9,10 @@ I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combi
 **At a glance**
 
 - **23 records on [Zenodo](https://zenodo.org/communities/alp-albayrak):** 20 preprints (15 in mathematics, 4 in neuroscience, 1 in psychology) and 3 software or data archives, with associated code and data.
-- **OEIS** (the integer-sequence encyclopedia): five sequences I contributed are approved ([A400028](https://oeis.org/A400028), [A400041](https://oeis.org/A400041), [A402994](https://oeis.org/A402994), [A403585](https://oeis.org/A403585), [A403586](https://oeis.org/A403586)). I also contributed the terms a(13) and a(15) of [A401861](https://oeis.org/A401861).
-- **12 pull requests merged** into Google DeepMind's [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop), with 10 more open, and 2 merged into the [Erdős Problems](https://github.com/teorth/erdosproblems) database. Ten of the merged PRs integrate AlpLab's own AI-assisted Lean 4 formalizations of known results through the Palomar registry; another adds formal statements and proved supporting lemmas, and one corrects documentation.
+- **OEIS** (the integer-sequence encyclopedia): six sequences I contributed are approved ([A400028](https://oeis.org/A400028), [A400041](https://oeis.org/A400041), [A400042](https://oeis.org/A400042), [A402994](https://oeis.org/A402994), [A403585](https://oeis.org/A403585), [A403586](https://oeis.org/A403586)). I also contributed the terms a(13) and a(15) of [A401861](https://oeis.org/A401861).
+- **12 pull requests merged** into Google DeepMind's [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop) and 2 merged into the [Erdős Problems](https://github.com/teorth/erdosproblems) database. Ten of the merged PRs integrate AlpLab's own AI-assisted Lean 4 formalizations of known results through the Palomar registry.
 - **Approved research team** on Open Math OS, as AlpLab Formal Math.
-- **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), a Wolfram MathWorld entry that cites my Lean formalization of a known bound, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. [More references](#external-citations-and-research-reuse--19-december-2026).
+- **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), a Wolfram MathWorld entry that cites my Lean formalization of a known bound, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. [More references](#external-citations-and-research-reuse--24-december-2026).
 - **Software:** a few open-source tools, listed further down. The newest is [Receipts for Jira](https://github.com/alpalbayrak91-boop/receipts-for-jira), written for the Codegeist 2026 hackathon.
 - **Public portfolio:** 49 repositories, including 28 standalone Lean 4 / Palomar proof packages and open-source research and verification tools (the [OEIS candidate data archive](https://doi.org/10.5281/zenodo.25528373) is archived on Zenodo).
 - **Kaggle:** bronze medal in Enveda CASMI 2026.
@@ -38,7 +38,7 @@ AlpLab is independent, with no institution behind it. If you find this work wort
 Supporters are named in the acknowledgments of the papers, in the repositories and on this page, and I am glad to write up, with real measurements, what their support made possible. Research conclusions stay independent of supporters. With thanks to Open Math OS and the SAIR Foundation, and to Enzonic, for their support so far.
 
 
-## External citations and research reuse — 19 December 2026
+## External citations and research reuse — 24 December 2026
 
 Selected references and examples of reuse:
 
@@ -51,8 +51,11 @@ Selected references and examples of reuse:
 - [Reply by `aiyoto-myth` on Erdős Problems issue #563](https://github.com/teorth/erdosproblems/issues/563#issuecomment-7722751283) (15 Dec) — extends my Problem 585 values to a(15) = 48 and a(16) = 53, and says its ladder reproduces my candidate and certificate counts for n ≤ 14.
 - Two merged Formal Conjectures pull requests by another contributor, [#10246](https://github.com/google-deepmind/formal-conjectures/pull/10246) (Erdős #642) and [#10237](https://github.com/google-deepmind/formal-conjectures/pull/10237) (Erdős #141), add links to my registered Lean proofs of known results (both merged 12 Dec).
 - [Erdős #272: longer-intersection research note](https://github.com/1337isnot1337/solved-conjectures/blob/ba9c384cd8b11c87219b50aee780bdba10f66c14/research/erdos-272/WINDOWS.md) — cites Theorem 5.2 of my short-intersection paper and builds on its signed-incidence method to treat additional intersection lengths. This is a partial result.
-
-These references document citations and research reuse; they are not peer-review assessments.
+- [Pan Arabica Systems](https://projectdiderot.com/papers/25d3ddef-e36e-47f5-8fdc-5c0dd455a124) (23 Dec) — uses my 58-edge example to determine a(17) = 58 for OEIS A402994.
+- [ogawa-tdu](https://github.com/lefttosolve2/open-math-agents/pull/292612) — a Lean formalization of my degree estimate for Erdős Problem 272 on 13 points.
+- [tyagishubham177](https://github.com/lefttosolve2/open-math-agents/pull/270203) — builds on my proof of the staircase inequality in work on Erdős Problem 272.
+- [plasma-ai/erdos](https://github.com/plasma-ai/erdos) — this open record of the Erdős problems links my Lean formalizations on its pages for Problems 573 and 642.
+- Lean4Human — three publications credit my results, two on Problem 272 and one on consecutive primes in arithmetic progression.
 
 ## Selected new formal mathematics
 
