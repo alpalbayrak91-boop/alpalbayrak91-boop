@@ -4,7 +4,7 @@
 
 I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combinatorics and Lean 4, some computational neuroscience and psychology on public data, and the tools I needed along the way. Our research is AI-assisted, with code, data and verification materials shared openly.
 
-[ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [All papers on Zenodo](https://zenodo.org/communities/alp-albayrak) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [Kaggle](https://www.kaggle.com/alpalbayrak) · [Sponsor this work](https://github.com/sponsors/alpalbayrak91-boop)
+[AlpLab website](https://alplab.enzonic.dev/en/) · [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [All papers on Zenodo](https://zenodo.org/communities/alp-albayrak) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [Kaggle](https://www.kaggle.com/alpalbayrak) · [Sponsor this work](https://github.com/sponsors/alpalbayrak91-boop)
 
 **At a glance**
 
