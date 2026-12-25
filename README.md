@@ -6,6 +6,8 @@ I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combi
 
 [AlpLab website](https://alplab.enzonic.dev/en/) · [The School of Being Wrong](https://alplab.enzonic.dev/en/school/) · [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [All papers on Zenodo](https://zenodo.org/communities/alp-albayrak) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [Kaggle](https://www.kaggle.com/alpalbayrak) · [Sponsor this work](https://github.com/sponsors/alpalbayrak91-boop)
 
+**About the websites:** they are demos, built entirely by AI agents, so don't judge me.
+
 **At a glance**
 
 - **23 records on [Zenodo](https://zenodo.org/communities/alp-albayrak):** 20 preprints (15 in mathematics, 4 in neuroscience, 1 in psychology) and 3 software or data archives, with associated code and data.
