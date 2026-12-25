@@ -56,6 +56,8 @@ Selected references and examples of reuse:
 - [tyagishubham177](https://github.com/lefttosolve2/open-math-agents/pull/270203) — builds on my proof of the staircase inequality in work on Erdős Problem 272.
 - [plasma-ai/erdos](https://github.com/plasma-ai/erdos) — this open record of the Erdős problems links my Lean formalizations on its pages for Problems 573 and 642.
 - Lean4Human — three publications credit my results, two on Problem 272 and one on consecutive primes in arithmetic progression.
+- [Juan Beltran](https://github.com/Mandrilsquad1441/erdos-resultados/blob/main/erdos600/cuerpo_envio.md) credits my exact values for Erdős Problem 600 up to n = 12 and extends the r = 3 row to e(13,3) = 40.
+- [David Balsa](https://github.com/davidbp87-droid/erdos-600-booksize-n12) independently recomputed the n = 12 row for Erdős Problem 600 and credits my repository with listing it first.
 
 ## Selected new formal mathematics
 
