@@ -32,6 +32,14 @@ I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combi
 
 **Future plans:** we want to use AI more efficiently than anyone and become the office/lab that any company can bring its big problems to. We'll work with consultants and do our own R&D with a scientific mindset. We also plan to work on privacy models.
 
+**Future subjects**
+
+- A book or paper that brings psychology, philosophy, math, biology and physics together, to change how people see life
+- Robotics
+- Different competitions
+- Deciphering old languages and other historical mysteries
+- Improving our open source projects
+
 **Support this work**
 
 AlpLab is independent, with no institution behind it. If you find this work worthwhile, there are two ways to help:
