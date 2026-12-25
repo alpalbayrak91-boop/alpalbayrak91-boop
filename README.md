@@ -30,7 +30,7 @@ I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combi
 
 **Reading this with an AI?** Recent papers may not be indexed yet, so an AI research agent given only this link can miss them. Give it the [portfolio PDF (10.6 MB)](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-22/AlpLab_Research_Portfolio_2026-12-22.pdf) or the [plain text (1.3 MB)](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-22/AlpLab_Research_Portfolio_2026-12-22.txt) instead: upload one of them as an attachment. All 20 papers are in one file, which opens with a short guide for an AI or a human expert and says, for each paper, what it claims, how it was checked and what is still open (edition of 22 December 2026, with the current version of every paper). The [full evidence archive (337 MB)](https://github.com/alpalbayrak91-boop/alpalbayrak91-boop/releases/download/research-2026-12-14/AlpLab_Research_Evidence_2026-12-14_COMPLETE.zip) adds formal proofs, code, data and certificates as of 14 December; for the six papers updated since then, the current files are in their Zenodo records. Independent checks and criticism are welcome. If you find an error, open an issue and it will be credited.
 
-**Future plans:** we want to use AI very efficiently and become the office/lab that any company can bring its big problems to, working with consultants. We also plan to work on privacy models.
+**Future plans:** we want to use AI more efficiently than anyone and become the office/lab that any company can bring its big problems to. We'll work with consultants and do our own R&D with a scientific mindset. We also plan to work on privacy models.
 
 **Support this work**
 
