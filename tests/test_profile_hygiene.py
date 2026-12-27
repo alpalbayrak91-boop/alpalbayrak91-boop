@@ -1,4 +1,5 @@
 import pathlib
+import re
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -65,7 +66,13 @@ class TestProfileHygiene(unittest.TestCase):
             self.assertNotIn(dead, research)
         self.assertIn("five sequences I contributed are approved/published", readme)
         self.assertNotIn("six sequences I contributed are approved", readme)
-        self.assertIn("12 merged and 11 open pull requests", readme)
+        # The counts change whenever a pull request is merged, so check that the page agrees with itself
+        # instead of pinning one day's numbers here.
+        summary = re.search(r"\*\*(\d+) pull requests merged and (\d+) open\*\*", readme)
+        detail = re.search(r"\*\*(\d+) merged and (\d+) open pull requests\*\*", readme)
+        self.assertIsNotNone(summary, "README summary line with the Formal Conjectures counts is missing")
+        self.assertIsNotNone(detail, "README Formal Conjectures section with the counts is missing")
+        self.assertEqual(summary.groups(), detail.groups())
         self.assertIn("formal-conjectures/pull/11712", readme)
         self.assertIn("prereg/wp1_lean4_repair_ablation_v17", readme)
 
