@@ -48,7 +48,7 @@ AlpLab is independent, with no institution behind it. If you find this work wort
 - **[GitHub Sponsors](https://github.com/sponsors/alpalbayrak91-boop).** Any amount helps keep the searches and Lean builds running.
 - **Compute, hardware or cloud credits.** Write to [alpalbayrak91@gmail.com](mailto:alpalbayrak91@gmail.com).
 
-Supporters are named in the acknowledgments of the papers, in the repositories and on this page, and I am glad to write up, with real measurements, what their support made possible. Research conclusions stay independent of supporters. With thanks to Open Math OS and the SAIR Foundation, and to Enzonic, for their support so far.
+Supporters are named in the acknowledgments of the papers, in the repositories and on this page, and I am glad to write up, with real measurements, what their support made possible. Research conclusions stay independent of supporters. With thanks to Open Math OS and the SAIR Foundation, Enzonic and Sentry for their support so far.
 
 
 ## External citations and research reuse — 24 December 2026
@@ -286,6 +286,7 @@ The [14 December portfolio release](https://github.com/alpalbayrak91-boop/alpalb
   - [AlpLab](https://alplab.enzonic.dev)
   - [Alp Albayrak — personal website](https://alpalbayrak.enzonic.dev)
   - [Erdős Small Values archive](https://erdos-small-values.enzonic.dev)
+- **Sentry** — Thank you for sponsoring AlpLab with an open-source plan.
 
 [Support AlpLab on GitHub Sponsors](https://github.com/sponsors/alpalbayrak91-boop). Your support would help me keep examples runnable, reproduce reported bugs and document what each check can miss. For [OEIS A402994](https://oeis.org/A402994), I share code, witness graphs and certificates. For [ProofGate](https://github.com/alpalbayrak91-boop/proofgate), I build checks that help identify when an AI-generated Lean proof changes the original statement. Financial and in-kind contributions will be transparently acknowledged in relevant publications, subject to the applicable funding terms. Research conclusions remain independent of supporters.
 
