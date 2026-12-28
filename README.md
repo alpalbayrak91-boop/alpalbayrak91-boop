@@ -14,6 +14,7 @@ I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combi
 - **OEIS** (the integer-sequence encyclopedia): five sequences I contributed are approved/published ([A400028](https://oeis.org/A400028), [A400041](https://oeis.org/A400041), [A402994](https://oeis.org/A402994), [A403585](https://oeis.org/A403585), [A403586](https://oeis.org/A403586)), one public entry is unreviewed while its relationship to [A227568](https://oeis.org/A227568) is discussed ([A400042](https://oeis.org/A400042)), and I contributed the terms a(13) and a(15) of [A401861](https://oeis.org/A401861).
 - **13 pull requests merged and 10 open** in Google DeepMind's [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aalpalbayrak91-boop) (as of 27 December 2026) and 2 merged into the [Erdős Problems](https://github.com/teorth/erdosproblems) database. Ten of the merged PRs integrate AlpLab's own AI-assisted Lean 4 formalizations of known results through the Palomar registry.
 - **Fixes sent to other projects:** Optuna, nibabel, UMAP, Pint and the Lean REPL. [List](#other-open-source-projects).
+- **Fixes merged from my reports:** pymoo fixed its R-metric from my diagnosis and reproduction. [List](#reports-other-people-turned-into-fixes).
 - **Approved research team** on Open Math OS, as AlpLab Formal Math.
 - **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), a Wolfram MathWorld entry that cites my Lean formalization of a known bound, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. [More references](#external-citations-and-research-reuse--24-december-2026).
 - **Software:** a few open-source tools, listed further down. The newest is [Receipts for Jira](https://github.com/alpalbayrak91-boop/receipts-for-jira), written for the Codegeist 2026 hackathon.
@@ -173,7 +174,7 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 | [PR #560](https://github.com/teorth/erdosproblems/pull/560) — OEIS links for #643 (t = 2) and #1146 | **Merged, 29 Nov 2026** |
 | [PR #629](https://github.com/teorth/erdosproblems/pull/629) — link #600 to OEIS A400028 | **Merged, 5 Dec 2026** |
 | [Issue #563](https://github.com/teorth/erdosproblems/issues/563) — computed small values for #585 | Open |
-| [Issue #630](https://github.com/teorth/erdosproblems/issues/630) — computed small values for #643 (t = 3) | Open |
+| [Issue #630](https://github.com/teorth/erdosproblems/issues/630) — computed small values for #643 (t = 3); [independently checked by `gorkemio`](https://github.com/teorth/erdosproblems/issues/630#issuecomment-7772269654), with DRAT certificates for n = 7 and 8 | Open |
 | [PR #727](https://github.com/teorth/erdosproblems/pull/727) — links #585 to OEIS A402994, credits my computations in #563, and independently checks n = 4–8 | Merged 9 December 2026; submitted by `Deldor14`, not by me. [A402994 is linked on the problem page](https://www.erdosproblems.com/585). |
 
 ### Other open-source projects
@@ -186,6 +187,15 @@ Selected external proof repositories: [Erdős #210](https://github.com/alpalbayr
 | [pint #2680](https://github.com/hgrecco/pint/pull/2680) | `np.isin` ignores unit conversion on scaled dimensionless quantities | Open |
 | [Lean REPL #186](https://github.com/leanprover-community/repl/pull/186) | Reports kernel-level `sorryAx`, with an optional strict mode | Open |
 | [awesome-lean-programming #17](https://github.com/saviorand/awesome-lean-programming/pull/17) | Adds proofgate-lean to the list | **Merged, 25 Dec 2026** |
+
+### Reports other people turned into fixes
+
+I reported the bug; someone else wrote the pull request and credited the report.
+
+| Report | Fix | Status |
+|---|---|---|
+| [pymoo #847](https://github.com/the-dual-space/pymoo/issues/847) — `RMetric` ignored `delta` when trimming the reference front | [PR #850](https://github.com/the-dual-space/pymoo/pull/850) by the maintainer, `blankjul`, with a test based on my reproduction | **Merged, 27 Dec 2026** |
+| [python-igraph #919](https://github.com/igraph/python-igraph/issues/919) — `Graph.Formula` reversed right-hand `+` arrowheads | [PR #925](https://github.com/igraph/python-igraph/pull/925) by `Sense-Uesugi` | Open |
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
