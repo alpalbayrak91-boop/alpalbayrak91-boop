@@ -16,7 +16,7 @@ I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combi
 - **Fixes sent to other projects:** Optuna, nibabel, UMAP, Pint and the Lean REPL. [List](#other-open-source-projects).
 - **Fixes merged from my reports:** pymoo fixed its R-metric from my diagnosis and reproduction. [List](#reports-other-people-turned-into-fixes).
 - **Approved research team** on Open Math OS, as AlpLab Formal Math.
-- **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), a Wolfram MathWorld entry that cites my Lean formalization of a known bound, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. [More references](#external-citations-and-research-reuse--24-december-2026).
+- **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), four Wolfram MathWorld entries that cite my Lean formalizations of known results, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. [More references](#external-citations-and-research-reuse--30-december-2026).
 - **Software:** a few open-source tools, listed further down. Recent additions include [Receipts for Jira](https://github.com/alpalbayrak91-boop/receipts-for-jira), written for the Codegeist 2026 hackathon.
 - **Public portfolio:** 58 non-fork public repositories (57 active and 1 archived), including 29 standalone Lean 4 / Palomar proof packages and open-source research and verification tools (the [OEIS candidate data archive](https://doi.org/10.5281/zenodo.25528373) is archived on Zenodo).
 - **Kaggle:** bronze medal in Enveda CASMI 2026.
@@ -52,26 +52,37 @@ AlpLab is independent, with no institution behind it. If you find this work wort
 Supporters are named in the acknowledgments of the papers, in the repositories and on this page, and I am glad to write up, with real measurements, what their support made possible. Research conclusions stay independent of supporters. With thanks to Open Math OS and the SAIR Foundation, Enzonic and Sentry for their support so far.
 
 
-## External citations and research reuse — 24 December 2026
+## External citations and research reuse — 30 December 2026
 
 Selected references and examples of reuse:
 
 - [Devin O’Keefe, Erdős #272 (14 Dec)](https://zenodo.org/records/25211062) — cites four of my preprints in its reference list: the t(13) note, the computer-free staircase proof, the t(13)–t(15) values and the endpoint dichotomy. It proposes a computer-assisted solution of the problem.
 - [Samyak Jain, Erdős #272 (14–15 Dec)](https://github.com/samyakj5/erdos-272) — its bibliography cites two of my preprints (the t(13)–t(15) values and the endpoint dichotomy). The repository proposes a computer-assisted proof for every n.
 - [Wolfram MathWorld, "Cycle Chord"](https://mathworld.wolfram.com/CycleChord.html) — states that Albayrak (2026) formalized the Chen–Erdős–Staton upper bound in Lean by a separate argument, and cites my [Palomar registry entry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000062&version=1). This is a formalization of a known bound, not a new theorem.
+- Wolfram MathWorld also cites my Palomar-verified Lean formalizations on [Ordinary Line](https://mathworld.wolfram.com/OrdinaryLine.html) (Kelly–Moser and Erdős #210), [Erdős–Littlewood–Offord Inequality](https://mathworld.wolfram.com/Erdos-Littlewood-OffordInequality.html) (reverse bound and sharpness, Erdős #395), and [Manickam–Miklós–Singhi Conjecture](https://mathworld.wolfram.com/Manickam-Miklos-SinghiConjecture.html) (zero-total-weight case). These references are to formalizations of known results.
 - [Samuil Petkov, Manickam–Miklós–Singhi conjecture (13 Dec)](https://hexagonmath.org/2612.01626v1) — lists my [Lean 4 formalization](https://delphi.science/r/palomar/PALOMAR-2026-12-05-000077) of the known quadratic-range theorem as one of its references.
 - [Julian Brooks, Erdős–Gyárfás (15 Dec)](https://zenodo.org/records/25223765) — starts from my 8,514-vertex design and data and reports a cubic graph on 8,490 vertices. This improves our earlier bound for cubic graphs from 8,514 to 8,490 vertices.
 - [Joshua Bie, Erdős #272 (5 Dec)](https://doi.org/10.5281/zenodo.24877040) — cites my t(13) = 82 and gives an independent proof of it together with t(14) = 95. A [review on Erdős Problem a Day](https://erdosproblemaday.com/submission/dhfyq7) of Bie's submission notes that my independent computation for n = 13 agrees.
 - [Reply by `aiyoto-myth` on Erdős Problems issue #563](https://github.com/teorth/erdosproblems/issues/563#issuecomment-7722751283) (15 Dec) — extends my Problem 585 values to a(15) = 48 and a(16) = 53, and says its ladder reproduces my candidate and certificate counts for n ≤ 14.
 - Two merged Formal Conjectures pull requests by another contributor, [#10246](https://github.com/google-deepmind/formal-conjectures/pull/10246) (Erdős #642) and [#10237](https://github.com/google-deepmind/formal-conjectures/pull/10237) (Erdős #141), add links to my registered Lean proofs of known results (both merged 12 Dec).
 - [Erdős #272: longer-intersection research note](https://github.com/1337isnot1337/solved-conjectures/blob/ba9c384cd8b11c87219b50aee780bdba10f66c14/research/erdos-272/WINDOWS.md) — cites Theorem 5.2 of my short-intersection paper and builds on its signed-incidence method to treat additional intersection lengths. This is a partial result.
-- [Pan Arabica Systems](https://projectdiderot.com/papers/25d3ddef-e36e-47f5-8fdc-5c0dd455a124) (23 Dec) — uses my 58-edge example to determine a(17) = 58 for OEIS A402994.
+- [Pan Arabica Systems](https://projectdiderot.com/papers/25d3ddef-e36e-47f5-8fdc-5c0dd455a124) (23 Dec) — uses my 58-edge example to determine a(17) = 58 for OEIS A402994; [Andre N.'s 27 December comment](https://github.com/teorth/erdosproblems/issues/563#issuecomment-8111976088) explicitly credits the original construction and their team's upper-bound computation.
 - [ogawa-tdu](https://github.com/lefttosolve2/open-math-agents/pull/292612) — a Lean formalization of my degree estimate for Erdős Problem 272 on 13 points.
 - [tyagishubham177](https://github.com/lefttosolve2/open-math-agents/pull/270203) — builds on my proof of the staircase inequality in work on Erdős Problem 272.
 - [plasma-ai/erdos](https://github.com/plasma-ai/erdos) — this open record of the Erdős problems links my Lean formalizations on its pages for Problems 573 and 642.
 - Lean4Human — three publications credit my results, two on Problem 272 and one on consecutive primes in arithmetic progression.
 - [Juan Beltran](https://github.com/Mandrilsquad1441/erdos-resultados/blob/main/erdos600/cuerpo_envio.md) credits my exact values for Erdős Problem 600 up to n = 12 and extends the r = 3 row to e(13,3) = 40.
 - [David Balsa](https://github.com/davidbp87-droid/erdos-600-booksize-n12) independently recomputed the n = 12 row for Erdős Problem 600 and credits my repository with listing it first.
+
+- [ProofXiv, Erdős #272](https://proofxiv.org/problems/erdos-problem-272-erdos-272) — its 16 December literature summary references my exact small values and analysis of families with no common element.
+
+**Research indexing:** The [GigaLean directory](https://github.com/ricfulop/mit-cba-gigalean/blob/27e89ed942ae48e081eeaa76419536e24804673b/directory/by-repo/alpalbayrak91-boop__erdos-kucuk-degerler.md) indexes AlpLab's public Lean material, including 465 formal proof files in the Erdős Small Values repository at its pinned snapshot. The entries are automatically indexed from public repositories.
+
+## Recent public research and software updates — late December 2026
+
+- **Erdős #585:** [merged witness and verifier package](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/pull/111) contains 95 graph witnesses across all 72 orders from 12 to 83. It reports improvements to 59 previously tabulated lower bounds, including a(83) ≥ 386; these are lower bounds rather than exact values.
+- **Spectral graph theory:** [Kemeny versus spectral-gap Braess census](https://github.com/alpalbayrak91-boop/spectral-braess-trees/pull/22) provides an order-15 counterexample with a rational witness and Sturm-chain verifier, where adding a chord increases both the Kemeny constant and the normalized-Laplacian spectral gap.
+- **ProofGate:** [streaming LRAT/BLRAT certificate verification](https://github.com/alpalbayrak91-boop/proofgate/pull/219) adds support for compressed CNF/proof files, a CakeML-backed verification path and structured audit output.
 
 ## Selected new formal mathematics
 
