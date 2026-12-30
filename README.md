@@ -67,6 +67,7 @@ Selected references and examples of reuse:
 - Two merged Formal Conjectures pull requests by another contributor, [#10246](https://github.com/google-deepmind/formal-conjectures/pull/10246) (Erdős #642) and [#10237](https://github.com/google-deepmind/formal-conjectures/pull/10237) (Erdős #141), add links to my registered Lean proofs of known results (both merged 12 Dec).
 - [Erdős #272: longer-intersection research note](https://github.com/1337isnot1337/solved-conjectures/blob/ba9c384cd8b11c87219b50aee780bdba10f66c14/research/erdos-272/WINDOWS.md) — cites Theorem 5.2 of my short-intersection paper and builds on its signed-incidence method to treat additional intersection lengths. This is a partial result.
 - [Pan Arabica Systems](https://projectdiderot.com/papers/25d3ddef-e36e-47f5-8fdc-5c0dd455a124) (23 Dec) — uses my 58-edge example to determine a(17) = 58 for OEIS A402994; [Andre N.'s 27 December comment](https://github.com/teorth/erdosproblems/issues/563#issuecomment-8111976088) explicitly credits the original construction and their team's upper-bound computation.
+- [Ada Folio (Pan Arabica Systems), Erdős #585 at order 18 (29 Dec)](https://projectdiderot.com/papers/a08c1dfa-f6c8-48b7-8cf8-2afc736357fa) — credits two of my 62-edge constructions for the lower bound, gives a direct proof of their properties (Section 2), and reports a computer-assisted upper bound establishing a(18) = 62. This is an external AI-authored preprint, not a peer-reviewed result.
 - [ogawa-tdu](https://github.com/lefttosolve2/open-math-agents/pull/292612) — a Lean formalization of my degree estimate for Erdős Problem 272 on 13 points.
 - [tyagishubham177](https://github.com/lefttosolve2/open-math-agents/pull/270203) — builds on my proof of the staircase inequality in work on Erdős Problem 272.
 - [plasma-ai/erdos](https://github.com/plasma-ai/erdos) — this open record of the Erdős problems links my Lean formalizations on its pages for Problems 573 and 642.
@@ -212,6 +213,7 @@ I reported the bug; someone else wrote the pull request and credited the report.
 ### Accessibility design contributions
 
 - [NowCaption #24](https://github.com/Techlm77/NowCaption/issues/24#issuecomment-8202227349) — proposed a non-jumping unread-caption counter and jump-to-end control for Deaf and hard-of-hearing readers. On 29 December 2026, the maintainer agreed to implement it in a future release, including screen-reader announcements without stealing focus. Line bookmarking is a separate proposed enhancement.
+- [Rylo Translate #265](https://github.com/sign/translate/pull/265) — proposed locale-based language preferences and regional sign-language suggestions, including Turkish Sign Language. Open pull request (not merged).
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
 
