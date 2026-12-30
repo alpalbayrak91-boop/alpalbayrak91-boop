@@ -212,7 +212,7 @@ I reported the bug; someone else wrote the pull request and credited the report.
 
 ### Accessibility design contributions
 
-- [NowCaption #24](https://github.com/Techlm77/NowCaption/issues/24#issuecomment-8202227349) — proposed a non-jumping unread-caption counter and jump-to-end control for Deaf and hard-of-hearing readers. On 29 December 2026, the maintainer agreed to implement it in a future release, including screen-reader announcements without stealing focus. Line bookmarking is a separate proposed enhancement.
+- [NowCaption #24](https://github.com/Techlm77/NowCaption/issues/24) — proposed a non-jumping unread-caption counter and jump-to-end control for Deaf and hard-of-hearing readers; implemented by the maintainer in [v1.2.35](https://github.com/Techlm77/NowCaption/releases/tag/v1.2.35) on 30 December 2026 and included in [v1.2.36](https://github.com/Techlm77/NowCaption/releases/tag/v1.2.36), including screen-reader announcements without stealing focus. Line bookmarking remains a separate proposed enhancement.
 - [Rylo Translate #265](https://github.com/sign/translate/pull/265) — proposed locale-based language preferences and regional sign-language suggestions, including Turkish Sign Language. Open pull request (not merged).
 
 ### On-Line Encyclopedia of Integer Sequences (OEIS)
