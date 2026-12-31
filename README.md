@@ -76,6 +76,15 @@ Selected references and examples of reuse:
 - [Juan Beltran](https://github.com/Mandrilsquad1441/erdos-resultados/blob/main/erdos600/cuerpo_envio.md) credits my exact values for Erdős Problem 600 up to n = 12 and extends the r = 3 row to e(13,3) = 40.
 - [David Balsa](https://github.com/davidbp87-droid/erdos-600-booksize-n12) independently recomputed the n = 12 row for Erdős Problem 600 and credits my repository with listing it first.
 
+- [adrifdez, Erdős #983](https://github.com/adrifdez/erdos-results/tree/HEAD/983) (28 Dec) — computes the exact values for every n ≤ 140 with checked certificates, credits my file and Lean proof for the case n = p² − 1, and agrees with my value f(31, 120) = 9.
+- [Juan Rusakiewicz Serna, Erdős #272](https://github.com/jrusakie/erdos-272) (27 Dec) — a verification of O’Keefe’s theorem that cites my t(13)–t(15) preprint and AlpLab’s replay of O’Keefe’s checker on Linux.
+- [palmentropyc, Erdős #585](https://github.com/palmentropyc/erdos-585/blob/HEAD/body.md) (27 Dec) — names my preprint as the source of the known exact values and linear bounds, next to its own explicit constants for large n.
+- [rolottr, Erdős #585](https://github.com/rolottr/erdos-585-explicit-lower-bounds) (26 Dec) — an independent construction that credits my preprint with the 4n − 10 family and the earlier lower bounds for n = 19 to 24.
+- [David Goldstick, Erdős–Gyárfás](https://github.com/innov8ion/cubic-graph-expansion-bounds) (26 Dec) — a Lean 4 formalization that credits my preprint with the necessary girth bound in one of its sharp theorems.
+- [Aleznox, Erdős #585](https://github.com/Aleznox/erdos-585) (24 Dec) — adds one vertex to my 58-edge graph on 17 vertices and obtains a(18) ≥ 62.
+- [backlands420, Erdős #80 and #600](https://github.com/backlands420/erdos-80-books-frontier) (24 Dec) — recomputes the rows n = 12 to 15 with DRAT certificates, reports that all 37 values shared with my tables agree, and adds five new ones.
+- [Jamar Johnson, Erdős #642](https://github.com/alchemist2014/left-to-solve-research/blob/HEAD/research/2026-12-12/erdos-graphs/orders/ORDERS.md) (12 Dec) — credits my order-13 maximum and uniqueness result and my peeling and degree-three extension arguments in the work that extends A400041 to order 18.
+- [erangeles, Erdős Problems pull request #732](https://github.com/teorth/erdosproblems/pull/732) (merged 9 Dec) — rebuilt my Lean proof package for Erdős #210 and linked it in the community database.
 - [ProofXiv, Erdős #272](https://proofxiv.org/problems/erdos-problem-272-erdos-272) — its 16 December literature summary references my exact small values and analysis of families with no common element.
 
 **Research indexing:** The [GigaLean directory](https://github.com/ricfulop/mit-cba-gigalean/blob/27e89ed942ae48e081eeaa76419536e24804673b/directory/by-repo/alpalbayrak91-boop__erdos-kucuk-degerler.md) indexes AlpLab's public Lean material, including 465 formal proof files in the Erdős Small Values repository at its pinned snapshot. The entries are automatically indexed from public repositories.
@@ -139,7 +148,7 @@ All Zenodo records in one place: [search by ORCID](https://zenodo.org/search?q=m
 
 Earlier version histories: [Erdős #272 (t(13) note)](https://doi.org/10.5281/zenodo.24780737) · [Mod-4 cycle-free graphs](https://doi.org/10.5281/zenodo.24741650) · [Erdős–Gyárfás](https://doi.org/10.5281/zenodo.24734250) · [Erdős #585](https://doi.org/10.5281/zenodo.24729897) · [Braess on trees](https://doi.org/10.5281/zenodo.24728791) · [Zarankiewicz](https://doi.org/10.5281/zenodo.24734360).
 
-For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pillon) and 8,644 (de Vallibus); references and scope are given in the corresponding preprint. For Zarankiewicz, see [J. Davies's result](https://github.com/jasondavies/zarankiewicz-numbers/commit/021ba59ef03eeaecfe8d1bc338ae0bdbd7e594d6), which gives `z(23,24;3,3) ≤ 232` and `z(24,24;3,3) = 240`.
+For context, earlier reported Erdős–Gyárfás upper bounds include 8,660 (Pillon) and 8,644 (de Vallibus); references and scope are given in the corresponding preprint. For Zarankiewicz, see [J. Davies's results](https://github.com/jasondavies/zarankiewicz-numbers), which now give the exact values `z(23,24;3,3) = 230` and `z(24,24;3,3) = 240`.
 
 ## Contributions to open mathematics
 
@@ -263,7 +272,7 @@ These are research and engineering tools, not guarantees of security. A passing 
 
 19 December 2026: **[Receipts for Jira](https://github.com/alpalbayrak91-boop/receipts-for-jira)**, a Jira Forge app written for the Codegeist 2026 hackathon. It matches the acceptance criteria of a work item to linked evidence and can block the Done transition until the check passes. It is new, and no results are claimed for it.
 
-New in late December 2026: [proofgate-lean](https://github.com/alpalbayrak91-boop/proofgate-lean) (a pre-build check for Lean 4 files), [spohn-tropical-cert](https://github.com/alpalbayrak91-boop/spohn-tropical-cert) (a finite-time convergence certifier), [kt-intersecting-star-obstruction](https://github.com/alpalbayrak91-boop/kt-intersecting-star-obstruction) [wowii22-palomar](https://github.com/alpalbayrak91-boop/wowii22-palomar) and [erdos283-alekseyev-palomar](https://github.com/alpalbayrak91-boop/erdos283-alekseyev-palomar) (Lean 4 proof packages), [cubic-edge-cycles-mod4](https://github.com/alpalbayrak91-boop/cubic-edge-cycles-mod4) (working notes) and [alplab-notes](https://github.com/alpalbayrak91-boop/alplab-notes) (smaller works).
+New in late December 2026: [proofgate-lean](https://github.com/alpalbayrak91-boop/proofgate-lean) (a pre-build check for Lean 4 files), [spohn-tropical-cert](https://github.com/alpalbayrak91-boop/spohn-tropical-cert) (a finite-time convergence certifier), [kt-intersecting-star-obstruction](https://github.com/alpalbayrak91-boop/kt-intersecting-star-obstruction), [wowii22-palomar](https://github.com/alpalbayrak91-boop/wowii22-palomar) and [erdos283-alekseyev-palomar](https://github.com/alpalbayrak91-boop/erdos283-alekseyev-palomar) (Lean 4 proof packages), [cubic-edge-cycles-mod4](https://github.com/alpalbayrak91-boop/cubic-edge-cycles-mod4) (working notes) and [alplab-notes](https://github.com/alpalbayrak91-boop/alplab-notes) (smaller works).
 
 ### Mathematical and behavioural research
 
