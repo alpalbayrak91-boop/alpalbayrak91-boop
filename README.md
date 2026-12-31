@@ -16,7 +16,7 @@ I run **AlpLab**, an independent research lab in Istanbul. Mostly extremal combi
 - **Fixes sent to other projects:** Optuna, nibabel, UMAP, Pint and the Lean REPL. [List](#other-open-source-projects).
 - **Fixes merged from my reports:** pymoo fixed its R-metric from my diagnosis and reproduction. [List](#reports-other-people-turned-into-fixes).
 - **Approved research team** on Open Math OS, as AlpLab Formal Math.
-- **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), four Wolfram MathWorld entries that cite my Lean formalizations of known results, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. [More references](#external-citations-and-research-reuse--30-december-2026).
+- **Use by others:** other researchers have cited or reused the work, for example [Devin O'Keefe's preprint](https://zenodo.org/records/25211062) on Erdős Problem 272 (cites four of my papers), four Wolfram MathWorld entries that cite my Lean formalizations of known results, and [Julian Brooks's preprint](https://zenodo.org/records/25223765), which improved one of my graph bounds. [More references](#external-citations-and-research-reuse--31-december-2026).
 - **Software:** a few open-source tools, listed further down. Recent additions include [Receipts for Jira](https://github.com/alpalbayrak91-boop/receipts-for-jira), written for the Codegeist 2026 hackathon.
 - **Public portfolio:** 58 non-fork public repositories (57 active and 1 archived), including 29 standalone Lean 4 / Palomar proof packages and open-source research and verification tools (the [OEIS candidate data archive](https://doi.org/10.5281/zenodo.25528373) is archived on Zenodo).
 - **Kaggle:** bronze medal in Enveda CASMI 2026.
@@ -52,11 +52,13 @@ AlpLab is independent, with no institution behind it. If you find this work wort
 Supporters are named in the acknowledgments of the papers, in the repositories and on this page, and I am glad to write up, with real measurements, what their support made possible. Research conclusions stay independent of supporters. With thanks to Open Math OS and the SAIR Foundation, Enzonic and Sentry for their support so far.
 
 
-## External citations and research reuse — 30 December 2026
+## External citations and research reuse — 31 December 2026
 
 Selected references and examples of reuse:
 
-- [Devin O’Keefe, Erdős #272 (14 Dec)](https://zenodo.org/records/25211062) — cites four of my preprints in its reference list: the t(13) note, the computer-free staircase proof, the t(13)–t(15) values and the endpoint dichotomy. It proposes a computer-assisted solution of the problem.
+- [Adam McKenna, overlapping and nested edge-disjoint cycles (30 Dec)](https://aixiv.online/abs/2612.13129) — cites my Erdős #585 preprint as reference [1], acknowledging its explicit linear-edge constructions in Section 1.1. It reports an independently developed, Lean-formalized asymptotic lower bound and a separate overlap theorem; the work is AI-authored and not human-refereed.
+
+- [Devin O’Keefe, Erdős #272 (14 Dec)](https://zenodo.org/records/25211062) — cites four of my preprints in its reference list: the t(13) note, the computer-free staircase proof, the t(13)–t(15) values and the endpoint dichotomy. It proposes a computer-assisted solution of the problem. The classification in the first part of Lemma 6.1 explicitly credits Theorem 5.2(1) of my endpoint-dichotomy preprint.
 - [Samyak Jain, Erdős #272 (14–15 Dec)](https://github.com/samyakj5/erdos-272) — its bibliography cites two of my preprints (the t(13)–t(15) values and the endpoint dichotomy). The repository proposes a computer-assisted proof for every n.
 - [Wolfram MathWorld, "Cycle Chord"](https://mathworld.wolfram.com/CycleChord.html) — states that Albayrak (2026) formalized the Chen–Erdős–Staton upper bound in Lean by a separate argument, and cites my [Palomar registry entry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000062&version=1). This is a formalization of a known bound, not a new theorem.
 - Wolfram MathWorld also cites my Palomar-verified Lean formalizations on [Ordinary Line](https://mathworld.wolfram.com/OrdinaryLine.html) (Kelly–Moser and Erdős #210), [Erdős–Littlewood–Offord Inequality](https://mathworld.wolfram.com/Erdos-Littlewood-OffordInequality.html) (reverse bound and sharpness, Erdős #395), and [Manickam–Miklós–Singhi Conjecture](https://mathworld.wolfram.com/Manickam-Miklos-SinghiConjecture.html) (zero-total-weight case). These references are to formalizations of known results.
