@@ -372,6 +372,12 @@ The [14 December portfolio release](https://github.com/alpalbayrak91-boop/alpalb
 
 </details>
 
+## How to cite
+
+- **Zenodo papers, datasets, and software releases:** Cite the version-specific Zenodo DOI of the edition you read in [Research outputs](#research-outputs--36-zenodo-records); the concept ("all versions") DOI always redirects to the newest release and can change over time.
+- **Standalone Lean 4 / Palomar proof packages and open-source repositories:** Cite the repository URL together with the exact Git commit SHA (or its repository `CITATION.cff` / Palomar record ID), and cite [OEIS sequences](#on-line-encyclopedia-of-integer-sequences-oeis) by their `A`-number.
+- **This portfolio index (`research/public-index.json`):** Machine-readable citation metadata (CFF 1.2.0, ORCID `0009-0008-9737-4477`) is provided in [`CITATION.cff`](CITATION.cff) (**Cite this repository** in the GitHub sidebar).
+
 ## License
 
 - **Repository code and text (`README.md`, `RESEARCH.md`, `PRIVACY.md`, CI/tests, and `research/authority-pairs/` scripts, synthetic prompts, and run logs):** [MIT License](LICENSE).
