@@ -1,0 +1,72 @@
+{
+  "as_of": "2027-01-01",
+  "github": {
+    "archived": 1,
+    "google-deepmind/formal-conjectures:merged": 14,
+    "google-deepmind/formal-conjectures:open": 9,
+    "public_nonfork": 58,
+    "teorth/erdosproblems:merged": 2,
+    "teorth/erdosproblems:open": 0
+  },
+  "oeis": {
+    "author_search": "https://oeis.org/search?q=author%3A%22Alp+Albayrak%22",
+    "authored_approved": [
+      "A400028",
+      "A400041",
+      "A400042",
+      "A402490",
+      "A402994",
+      "A403585",
+      "A403586",
+      "A403588"
+    ],
+    "extensions": {
+      "A401861": [
+        13,
+        15
+      ]
+    },
+    "unreviewed": [
+      "A400042"
+    ]
+  },
+  "orcid": "0009-0008-9737-4477",
+  "zenodo_latest": {
+    "24729216": "Software",
+    "24734930": "Preprint",
+    "24735880": "Preprint",
+    "24736092": "Preprint",
+    "24736200": "Preprint",
+    "24741215": "Preprint",
+    "24753308": "Preprint",
+    "24780738": "Preprint",
+    "24894954": "Preprint",
+    "24899231": "Preprint",
+    "24899950": "Preprint",
+    "25104932": "Preprint",
+    "25104956": "Preprint",
+    "25130729": "Software",
+    "25345599": "Preprint",
+    "25345622": "Preprint",
+    "25422221": "Preprint",
+    "25423413": "Preprint",
+    "25442242": "Preprint",
+    "25454247": "Preprint",
+    "25528373": "Dataset",
+    "25625141": "Technical note",
+    "25626395": "Preprint",
+    "25627301": "Preprint",
+    "25635439": "Technical note",
+    "25640929": "Software",
+    "25682210": "Preprint",
+    "25693916": "Preprint",
+    "25697530": "Preprint",
+    "25801771": "Preprint",
+    "25844925": "Preprint",
+    "25855616": "Preprint",
+    "25857238": "Preprint",
+    "25863141": "Preprint",
+    "25863210": "Preprint",
+    "25865031": "Preprint"
+  }
+}

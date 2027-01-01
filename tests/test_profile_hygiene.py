@@ -1,3 +1,4 @@
+import json
 import pathlib
 import re
 import unittest
@@ -39,7 +40,7 @@ class TestProfileHygiene(unittest.TestCase):
 
 
 
-    def test_latest_zenodo_versions_and_five_approved_oeis(self):
+    def test_latest_zenodo_versions_and_oeis(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         for latest_doi in (
             "10.5281/zenodo.25454247",
@@ -64,8 +65,29 @@ class TestProfileHygiene(unittest.TestCase):
             "alpalbayrak91-boop.github.io/alplab-vitrin",
         ):
             self.assertNotIn(dead, research)
-        self.assertIn("five sequences I contributed are approved/published", readme)
-        self.assertNotIn("six sequences I contributed are approved", readme)
+        facts = json.loads((ROOT / "research/public-index.json").read_text())
+        oeis = facts["oeis"]
+        section = readme.split("#### Sequences I authored", 1)[1].split("#### Terms I contributed", 1)[0]
+        identifiers = re.findall(r"^- [*][*]\[(A[0-9]{6})\]\(https://oeis[.]org/\1\)", section, re.M)
+        self.assertGreater(len(identifiers), 0)
+        self.assertEqual(sorted(identifiers), sorted(oeis["authored_approved"]))
+        self.assertEqual(len(identifiers), len(set(identifiers)))
+        self.assertIn(f"**{len(identifiers)} published sequences**", readme)
+        self.assertFalse(set(identifiers) & set(oeis["extensions"]))
+        for key in oeis["unreviewed"]:
+            self.assertIn(key, identifiers)
+            self.assertRegex(section, rf"(?m)^- [*][*].{key}.*unreviewed")
+        for key in oeis["extensions"]:
+            self.assertIn("https://oeis.org/" + key, readme.split("#### Terms I contributed", 1)[1])
+        records = facts["zenodo_latest"]
+        self.assertIn(f"**{len(records)} records on [Zenodo]", readme)
+        self.assertIn(f"Research outputs — {len(records)} Zenodo records", readme)
+        table = readme.split("### Publications and research archives", 1)[1].split("All Zenodo records", 1)[0]
+        ids = [re.search(r"doi[.]org/10[.]5281/zenodo[.]([0-9]+)", line.rsplit(" | ", 1)[-1])[1]
+               for line in table.splitlines() if line.startswith("| **")]
+        self.assertCountEqual(ids, records.keys())
+        self.assertEqual(len(records), len(set(ids)))
+        self.assertIn(f"{sum(t == 'Preprint' for t in records.values())} preprints", readme)
         # The counts change whenever a pull request is merged, so check that the page agrees with itself
         # instead of pinning one day's numbers here.
         summary = re.search(r"\*\*(\d+) pull requests merged and (\d+) open\*\*", readme)
@@ -73,6 +95,8 @@ class TestProfileHygiene(unittest.TestCase):
         self.assertIsNotNone(summary, "README summary line with the Formal Conjectures counts is missing")
         self.assertIsNotNone(detail, "README Formal Conjectures section with the counts is missing")
         self.assertEqual(summary.groups(), detail.groups())
+        self.assertEqual(summary.groups(), tuple(str(facts["github"]["google-deepmind/formal-conjectures:" + k])
+                                                 for k in ("merged", "open")))
         self.assertIn("formal-conjectures/pull/11712", readme)
         self.assertIn("prereg/wp1_lean4_repair_ablation_v17", readme)
 

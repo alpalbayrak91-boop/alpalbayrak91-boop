@@ -4,7 +4,7 @@ Independent researcher and open-source developer based in Istanbul, Türkiye. My
 
 [ORCID: 0009-0008-9737-4477](https://orcid.org/0009-0008-9737-4477) · [Research code and data](https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler) · [ProofGate](https://github.com/alpalbayrak91-boop/proofgate)
 
-> **Archival note (29 December 2026):** This file retains the 11–12 December 2026 research snapshot. For the current 29 December 2026 inventory (32 Zenodo records, 14 merged and 9 open Formal Conjectures PRs, 29 standalone Lean 4 / Palomar proof packages, external open-source PRs, and updated OEIS statuses), see [`README.md`](README.md).
+> **Archive** · This file preserves the December 2026 research snapshot. See the [current inventory](README.md) and its [machine-readable source IDs](research/public-index.json).
 
 **Research snapshot (11 December 2026):** 18 Zenodo records (17 preprints and one research software/data archive); 17 pull requests to Google DeepMind Formal Conjectures (6 merged, 11 open, all with approving reviews); two merged contributions to the Erdős Problems database. These counts refer to distinct records and contributions, not independently solved open problems.
 
